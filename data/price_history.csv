@@ -7088,3 +7088,66 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-11-22T12:41:24.023019+00:00,svq1,69584,Pepino,Verdura,Pieza,0.24,kg,0.44,1.850,kg
 2026-11-22T12:41:24.023019+00:00,svq1,69937,Tomate ensalada,Verdura,Pieza,0.21,kg,0.53,2.500,kg
 2026-11-22T12:41:24.023019+00:00,svq1,8175,Manzana roja acidulce,Fruta,Pieza,0.25,kg,0.60,2.400,kg
+2026-11-23T14:53:20.746843+00:00,svq1,10005,Chocolate líquido a la taza Hacendado,Cacao soluble y chocolate a la taza,Brik,1.0,l,2.35,2.350,L
+2026-11-23T14:53:20.746843+00:00,svq1,10126,Fruta + leche tropical Bifrutas,Fruta variada,,1.2,l,2.59,2.159,L
+2026-11-23T14:53:20.746843+00:00,svq1,12157,Bombones Ferrero Rocher,Chocolate,Caja,0.2,kg,6.95,34.750,kg
+2026-11-23T14:53:20.746843+00:00,svq1,12874,Tacos de pavo,Aves y pollo,Bandeja,0.57,kg,4.33,7.600,kg
+2026-11-23T14:53:20.746843+00:00,svq1,13593,Café molido descafeinado Hacendado,Café molido y en grano,Paquete,0.5,kg,4.40,8.800,kg
+2026-11-23T14:53:20.746843+00:00,svq1,13816,Refresco Coca-Cola zero azúcar,Refresco de cola,Botella,1.25,l,1.69,1.352,L
+2026-11-23T14:53:20.746843+00:00,svq1,13817,Refresco Fanta limón,Refresco de naranja y de limón,Pack-9,2.97,l,6.30,2.122,L
+2026-11-23T14:53:20.746843+00:00,svq1,16438,Bebida isotónica melocotón rojo Aquarius,Isotónico y energético,Botella,1.5,l,1.79,1.194,L
+2026-11-23T14:53:20.746843+00:00,svq1,17572,Pan tostado fino con sésamo y sal marina Delicate Crisp Wasa,Pan tostado y rallado,Paquete,0.19,kg,1.40,7.369,kg
+2026-11-23T14:53:20.746843+00:00,svq1,17707,Refresco Coca-Cola zero azúcar zero cafeína,Refresco de cola,Botella,1.25,l,1.00,0.800,L
+2026-11-23T14:53:20.746843+00:00,svq1,17997,Chocolate con leche Fussion Hacendado relleno crema de fresa,Chocolate,Tableta,0.15,kg,1.75,11.667,kg
+2026-11-23T14:53:20.746843+00:00,svq1,18297,Napolitana mixta,Bollería de horno,Pieza,0.147,kg,0.95,6.463,kg
+2026-11-23T14:53:20.746843+00:00,svq1,18451,Mortadela extrafina Hacendado lonchas,Chopped y mortadela,Paquete,0.15,kg,1.80,12.000,kg
+2026-11-23T14:53:20.746843+00:00,svq1,18497,Papilla 8 cereales con galleta María Nestlé +6 meses,Alimentación infantil,Caja,0.48,kg,4.50,9.375,kg
+2026-11-23T14:53:20.746843+00:00,svq1,18498,Papilla 8 cereales con miel Nestlé +6 meses,Alimentación infantil,Caja,0.48,kg,4.50,9.375,kg
+2026-11-23T14:53:20.746843+00:00,svq1,19846,Cacao soluble ColaCao original,Cacao soluble y chocolate a la taza,Caja,2.2,kg,14.95,6.796,kg
+2026-11-23T14:53:20.746843+00:00,svq1,22430,Maxi pavo Hacendado finas lonchas,Aves y jamón cocido,Paquete,0.4,kg,2.95,7.375,kg
+2026-11-23T14:53:20.746843+00:00,svq1,24090,Patas cocidas de cangrejo africano Sanamar congelados,Marisco,Caja,0.8,kg,20.00,25.000,kg
+2026-11-23T14:53:20.746843+00:00,svq1,24586,Fruta + leche Proteína 20 gr Don Simón sin azúcares añadidos con colágeno y vitamina C,Fruta variada,Brik,0.33,l,1.00,3.031,L
+2026-11-23T14:53:20.746843+00:00,svq1,26997,Refresco Coca-Cola zero azúcar zero cafeína,Refresco de cola,,3.96,l,9.36,2.364,L
+2026-11-23T14:53:20.746843+00:00,svq1,27184,Refresco Coca-Cola light,Refresco de cola,Pack-9,2.97,l,8.10,2.728,L
+2026-11-23T14:53:20.746843+00:00,svq1,27204,Agua mineral grande Font Vella,Agua,Botella,1.5,l,0.69,0.460,L
+2026-11-23T14:53:20.746843+00:00,svq1,27216,Agua mineral grande Lanjarón,Agua,Botella,1.5,l,0.63,0.420,L
+2026-11-23T14:53:20.746843+00:00,svq1,27291,Agua mineral grande Lanjarón,Agua,,9.0,l,3.60,0.400,L
+2026-11-23T14:53:20.746843+00:00,svq1,27321,Refresco Coca-Cola,Refresco de cola,Pack-12,3.96,l,10.80,2.728,L
+2026-11-23T14:53:20.746843+00:00,svq1,27350,Agua mineral grande Font Vella,Agua,,9.0,l,4.02,0.447,L
+2026-11-23T14:53:20.746843+00:00,svq1,27426,Refresco Coca-Cola zero azúcar,Refresco de cola,,3.96,l,10.80,2.728,L
+2026-11-23T14:53:20.746843+00:00,svq1,27479,Agua mineral grande Lanjarón,Agua,Garrafa,6.25,l,1.89,0.303,L
+2026-11-23T14:53:20.746843+00:00,svq1,27502,Refresco Fanta naranja,Refresco de naranja y de limón,Lata,0.33,l,0.79,2.394,L
+2026-11-23T14:53:20.746843+00:00,svq1,27510,Refresco Fanta naranja zero azúcares añadidos,Refresco de naranja y de limón,Lata,0.33,l,0.73,2.213,L
+2026-11-23T14:53:20.746843+00:00,svq1,27571,Refresco Fanta naranja,Refresco de naranja y de limón,Pack-9,2.97,l,6.30,2.122,L
+2026-11-23T14:53:20.746843+00:00,svq1,27602,Refresco Fanta limón,Refresco de naranja y de limón,Lata,0.33,l,0.79,2.394,L
+2026-11-23T14:53:20.746843+00:00,svq1,27608,Refresco Fanta limón zero azúcares añadidos,Refresco de naranja y de limón,Lata,0.33,l,0.73,2.213,L
+2026-11-23T14:53:20.746843+00:00,svq1,27761,Refresco limón Schweppes original,Refresco de naranja y de limón,Pack-8,2.64,l,7.76,2.940,L
+2026-11-23T14:53:20.746843+00:00,svq1,2794,Filetes pechuga de pavo,Aves y pollo,Bandeja,0.59,kg,4.87,8.250,kg
+2026-11-23T14:53:20.746843+00:00,svq1,28181,Refresco Coca-Cola,Refresco de cola,Botella,1.25,l,1.69,1.352,L
+2026-11-23T14:53:20.746843+00:00,svq1,29612,Bebida isotónica limón Aquarius zero azúcar,Isotónico y energético,Botella,1.5,l,1.79,1.194,L
+2026-11-23T14:53:20.746843+00:00,svq1,30501,Mandarinas,Fruta,,1.5,kg,3.50,2.334,kg
+2026-11-23T14:53:20.746843+00:00,svq1,3485,Naranjas,Fruta,Malla,5.0,kg,5.00,1.000,kg
+2026-11-23T14:53:20.746843+00:00,svq1,35612,Champú Repara & Protege Pantene cabello débil y dañado,Champú,Bote,0.3,l,3.55,1.184,100 ml
+2026-11-23T14:53:20.746843+00:00,svq1,35613,Mascarilla Repara & Protege Pantene cabello dañado y seco,Acondicionador y mascarilla,Tarro,0.2,l,2.85,1.425,100 ml
+2026-11-23T14:53:20.746843+00:00,svq1,35614,Ampollas tratamiento intensivo Repara & Protege Pantene cabello dañado,Acondicionador y mascarilla,Caja,0.045,l,4.25,1.417,ud
+2026-11-23T14:53:20.746843+00:00,svq1,35615,Acondicionador Repara & Protege Pantene,Acondicionador y mascarilla,Bote,0.25,l,4.00,1.600,100 ml
+2026-11-23T14:53:20.746843+00:00,svq1,35987,Cereales de arroz inflado Choco Krispies Kellogg's con chocolate,Cereales,Caja,0.42,kg,2.85,6.786,kg
+2026-11-23T14:53:20.746843+00:00,svq1,36333,Turrón de yema tostada Hacendado,Turrones,Tableta,0.25,kg,2.50,10.000,kg
+2026-11-23T14:53:20.746843+00:00,svq1,4022,Paletilla de cordero entera congelada,Carne congelada,Pieza,1.2,kg,18.60,15.500,kg
+2026-11-23T14:53:20.746843+00:00,svq1,51073,Queso untar original Philadelphia,"Queso untable, fresco y especialidades",Tarrina,0.27,kg,1.95,7.223,kg
+2026-11-23T14:53:20.746843+00:00,svq1,51079,Queso untar light Philadelphia,"Queso untable, fresco y especialidades",Tarrina,0.27,kg,1.95,7.223,kg
+2026-11-23T14:53:20.746843+00:00,svq1,62306,Vieira Hacendado ultracongelada,Marisco,Pieza,0.12,kg,2.35,19.584,kg
+2026-11-23T14:53:20.746843+00:00,svq1,62323,Cigala cruda grande Hacendado ultracongelado,Marisco,Caja,0.5,kg,16.95,33.900,kg
+2026-11-23T14:53:20.746843+00:00,svq1,63321,San Jacobos empanados de york y queso Hacendado ultracongelados,Rebozados,Paquete,0.35,kg,1.35,3.858,kg
+2026-11-23T14:53:20.746843+00:00,svq1,63323,Nuggets de pollo Hacendado ultracongelados,Empanados y elaborados,Paquete,0.5,kg,2.60,5.200,kg
+2026-11-23T14:53:20.746843+00:00,svq1,69220,Coliflor,Verdura,Pieza,1.06,kg,2.17,2.050,kg
+2026-11-23T14:53:20.746843+00:00,svq1,69580,Brócoli,Verdura,Pieza,0.48,kg,0.96,2.000,kg
+2026-11-23T14:53:20.746843+00:00,svq1,8618,Fideos orientales Yatekomo sabor pollo Gallina Blanca,Pasta y fideos,Vaso,0.06,kg,1.40,23.334,kg
+2026-11-23T14:53:20.746843+00:00,svq1,8645,Fideos orientales Yatekomo sabor pollo Gallina Blanca,Pasta y fideos,,0.18,kg,3.45,19.167,kg
+2026-11-23T14:53:20.746843+00:00,svq1,86496,Bombones de chocolate con leche Lindor Lindt,Chocolate,Caja,0.2,kg,9.95,49.750,kg
+2026-11-23T14:53:20.746843+00:00,svq1,8778,Refresco Fanta naranja zero azúcares añadidos,Refresco de naranja y de limón,,2.64,l,4.48,1.697,L
+2026-11-23T14:53:20.746843+00:00,svq1,8779,Refresco Fanta limón zero azúcares añadidos,Refresco de naranja y de limón,,2.64,l,4.48,1.697,L
+2026-11-23T14:53:20.746843+00:00,svq1,87997,Bacaladilla abierta,Pescado fresco,Bandeja,0.25,kg,4.00,16.000,kg
+2026-11-23T14:53:20.746843+00:00,svq1,8950,Turrón de chocolate Suchard,Turrones,Tableta,0.23,kg,3.95,17.174,kg
+2026-11-23T14:53:20.746843+00:00,svq1,9886,Refresco Coca-Cola,Refresco de cola,,2.5,l,3.30,1.320,L
+2026-11-23T14:53:20.746843+00:00,svq1,9887,Refresco Coca-Cola zero azúcar,Refresco de cola,,2.5,l,3.30,1.320,L
