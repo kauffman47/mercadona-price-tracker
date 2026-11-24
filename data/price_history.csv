@@ -7151,3 +7151,77 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-11-23T14:53:20.746843+00:00,svq1,8950,Turrón de chocolate Suchard,Turrones,Tableta,0.23,kg,3.95,17.174,kg
 2026-11-23T14:53:20.746843+00:00,svq1,9886,Refresco Coca-Cola,Refresco de cola,,2.5,l,3.30,1.320,L
 2026-11-23T14:53:20.746843+00:00,svq1,9887,Refresco Coca-Cola zero azúcar,Refresco de cola,,2.5,l,3.30,1.320,L
+2026-11-24T14:58:45.494237+00:00,svq1,11583,Vino tinto Fariña DO Gran Dama de Toro,Vino tinto,Botella,0.75,l,5.90,7.867,L
+2026-11-24T14:58:45.494237+00:00,svq1,11610,Bol oro Navidad Bosque Verde,Menaje y conservación de alimentos,Paquete,5.0,ud,1.80,0.360,ud
+2026-11-24T14:58:45.494237+00:00,svq1,11968,Vino blanco Chardonnay Mar de Uvas,Vino blanco,Botella,0.75,l,2.20,2.934,L
+2026-11-24T14:58:45.494237+00:00,svq1,11994,Lasaña de pollo Hacendado,Platos preparados calientes,Bandeja,0.35,kg,2.70,7.715,kg
+2026-11-24T14:58:45.494237+00:00,svq1,14140,Galletas caramelizadas Lotus Biscoff,Galletas,Paquete,0.186,kg,1.70,9.140,kg
+2026-11-24T14:58:45.494237+00:00,svq1,14258,Paleta de bellota ibérica 100% La Hacienda del Ibérico,Jamón serrano,Pieza,4.5,kg,100.00,25.000,kg
+2026-11-24T14:58:45.494237+00:00,svq1,14366,Vino fino Alvear Monumental DO Montilla-Moriles,Vino blanco,Caja,3.0,l,7.10,2.367,L
+2026-11-24T14:58:45.494237+00:00,svq1,14727,Aceite de oliva virgen extra Hacendado,"Aceite, vinagre y sal",Garrafa,5.0,l,17.50,3.500,L
+2026-11-24T14:58:45.494237+00:00,svq1,17992,Espuma cabello Xtra Forte Deliplus fijación 4,Fijación cabello,Bote,0.25,l,1.55,0.620,100 ml
+2026-11-24T14:58:45.494237+00:00,svq1,17993,Espuma cabello Ondas Curly Deliplus fijación 3,Fijación cabello,Bote,0.25,l,1.55,0.620,100 ml
+2026-11-24T14:58:45.494237+00:00,svq1,17994,Espuma cabello Volum Deliplus fijación 2,Fijación cabello,Bote,0.25,l,1.55,0.620,100 ml
+2026-11-24T14:58:45.494237+00:00,svq1,18756,Masa fresca empanada Hacendado,Harina y preparado repostería,,0.6,kg,2.60,4.334,kg
+2026-11-24T14:58:45.494237+00:00,svq1,18791,Canela Ceylan molida Hacendado,Especias,Bote,0.045,kg,1.50,3.334,100 g
+2026-11-24T14:58:45.494237+00:00,svq1,18793,Detergente ropa Frescura Bosque Verde líquido,Detergente y suavizante ropa,Botella,3.0,l,3.50,0.059,lv
+2026-11-24T14:58:45.494237+00:00,svq1,21536,Jamón de bellota ibérico 100% La Hacienda del ibérico,Jamón serrano,Pieza,6.5,kg,275.00,39.286,kg
+2026-11-24T14:58:45.494237+00:00,svq1,23676,Vino tinto Syrah Mar de Uvas,Vino tinto,Botella,0.75,l,1.95,2.600,L
+2026-11-24T14:58:45.494237+00:00,svq1,27074,Cerveza Victoria Málaga,Cerveza,Lata,0.33,l,0.64,1.940,L
+2026-11-24T14:58:45.494237+00:00,svq1,27100,Cerveza Heineken,Cerveza,Lata,0.33,l,0.92,2.788,L
+2026-11-24T14:58:45.494237+00:00,svq1,27679,Cerveza Heineken,Cerveza,Pack-8,2.64,l,7.36,2.788,L
+2026-11-24T14:58:45.494237+00:00,svq1,28032,Ginebra Dry Gin Seagram's,Licores,Botella,0.7,l,15.45,22.072,L
+2026-11-24T14:58:45.494237+00:00,svq1,28604,Whisky escocés Ballantine's,Licores,Botella,0.7,l,12.95,18.500,L
+2026-11-24T14:58:45.494237+00:00,svq1,28610,Whisky escocés Red Label Johnnie Walker,Licores,Botella,0.7,l,13.50,19.286,L
+2026-11-24T14:58:45.494237+00:00,svq1,28613,Whisky escocés J&B,Licores,Botella,0.7,l,10.95,15.643,L
+2026-11-24T14:58:45.494237+00:00,svq1,28630,Whisky escocés Black Label Johnnie Walker,Licores,Botella,0.7,l,25.95,37.072,L
+2026-11-24T14:58:45.494237+00:00,svq1,28712,Ginebra London Dry Gin Beefeater,Licores,Botella,0.7,l,12.45,17.786,L
+2026-11-24T14:58:45.494237+00:00,svq1,28775,Ginebra London Dry Gin Tanqueray,Licores,Botella,0.7,l,13.50,19.286,L
+2026-11-24T14:58:45.494237+00:00,svq1,28921,Cava brut Cabré & Sabaté,Sidra y cava,Botella,0.75,l,3.15,4.200,L
+2026-11-24T14:58:45.494237+00:00,svq1,28939,Cava semi seco Cabré & Sabaté,Sidra y cava,Botella,0.75,l,2.80,3.734,L
+2026-11-24T14:58:45.494237+00:00,svq1,28969,Cava brut Anna Codorníu,Sidra y cava,Botella,0.75,l,8.00,10.667,L
+2026-11-24T14:58:45.494237+00:00,svq1,28999,Bebida zumo de manzana El Lagar sin alcohol,Sidra y cava,Botella,0.75,l,2.00,2.667,L
+2026-11-24T14:58:45.494237+00:00,svq1,3021,Manzana Granny Smith,Fruta,Pieza,0.17,kg,0.43,2.500,kg
+2026-11-24T14:58:45.494237+00:00,svq1,3026,Papaya,Fruta,Pieza,0.64,kg,3.36,5.250,kg
+2026-11-24T14:58:45.494237+00:00,svq1,3050,Mango,Fruta,Pieza,0.37,kg,1.07,2.900,kg
+2026-11-24T14:58:45.494237+00:00,svq1,3076,Piña,Fruta,Pieza,2.16,kg,4.32,2.000,kg
+2026-11-24T14:58:45.494237+00:00,svq1,3170,Pera Ercolina,Fruta,Pieza,0.09,kg,0.26,2.900,kg
+2026-11-24T14:58:45.494237+00:00,svq1,3210,Limón,Fruta,Pieza,0.22,kg,0.55,2.500,kg
+2026-11-24T14:58:45.494237+00:00,svq1,33026,Mix de pepinillos y cebollitas Hacendado,Aceitunas y encurtidos,Tarro,0.67,kg,1.85,5.000,kg
+2026-11-24T14:58:45.494237+00:00,svq1,3506,Melón piel de sapo,Fruta,Pieza,2.91,kg,6.40,2.200,kg
+2026-11-24T14:58:45.494237+00:00,svq1,3515,Medio melón piel de sapo,Fruta,1/2 Pieza,1.51,kg,3.93,2.600,kg
+2026-11-24T14:58:45.494237+00:00,svq1,37156,Vino tinto tempranillo The Guv'Nor El Mandamás,Vino tinto,Botella,0.75,l,2.95,3.934,L
+2026-11-24T14:58:45.494237+00:00,svq1,37277,Vino tinto reserva Abadía Mantrús DO Ribera del Duero,Vino tinto,Botella,0.75,l,5.50,7.334,L
+2026-11-24T14:58:45.494237+00:00,svq1,3915,Granada,Fruta,Pieza,0.48,kg,1.44,3.000,kg
+2026-11-24T14:58:45.494237+00:00,svq1,4022,Paletilla de cordero entera congelada,Carne congelada,Pieza,1.2,kg,20.28,16.900,kg
+2026-11-24T14:58:45.494237+00:00,svq1,4072,Paletilla de lechal entera congelada,Carne congelada,Pieza,0.644,kg,18.68,29.000,kg
+2026-11-24T14:58:45.494237+00:00,svq1,4265,Spaghetti carbonara Hacendado,Platos preparados calientes,Bandeja,0.28,kg,2.00,7.143,kg
+2026-11-24T14:58:45.494237+00:00,svq1,4487,Lasaña boloñesa Hacendado,Platos preparados calientes,Bandeja,0.35,kg,2.70,7.715,kg
+2026-11-24T14:58:45.494237+00:00,svq1,4491,Lasaña de espinacas y requesón Hacendado,Platos preparados calientes,Bandeja,0.35,kg,2.70,7.715,kg
+2026-11-24T14:58:45.494237+00:00,svq1,52533,Lambrusco rosado dell'Emilia Piccolo Giovanni,Vino lambrusco y espumoso,Botella,0.75,l,2.15,2.867,L
+2026-11-24T14:58:45.494237+00:00,svq1,5270,Paletilla de cochinillo congelada,Carne congelada,Pieza,1.75,kg,15.58,8.900,kg
+2026-11-24T14:58:45.494237+00:00,svq1,52786,Vino tinto Pieza Rey DO Rioja,Vino tinto,Botella,0.75,l,7.90,10.534,L
+2026-11-24T14:58:45.494237+00:00,svq1,66314,Vino tinto crianza Cune DO Rioja,Vino tinto,Botella,0.75,l,6.95,9.267,L
+2026-11-24T14:58:45.494237+00:00,svq1,66332,Frizzante blanco verdejo DulZ.Ze,Vino lambrusco y espumoso,Botella,0.75,l,2.70,3.600,L
+2026-11-24T14:58:45.494237+00:00,svq1,66352,Vino blanco semidulce Diamante DO Rioja,Vino blanco,Botella,0.75,l,4.40,5.867,L
+2026-11-24T14:58:45.494237+00:00,svq1,66358,Cerveza Victoria Málaga,Cerveza,,3.96,l,6.24,1.576,L
+2026-11-24T14:58:45.494237+00:00,svq1,66369,Vino blanco verdejo Abadía Mantrús DO Rueda,Vino blanco,Botella,0.75,l,2.20,2.934,L
+2026-11-24T14:58:45.494237+00:00,svq1,66495,Vino blanco suave y afrutado El Pescaito,Vino blanco,Botella,0.75,l,2.05,2.734,L
+2026-11-24T14:58:45.494237+00:00,svq1,67089,Cerveza Pilsen Cruzcampo,Cerveza,,5.94,l,9.90,1.667,L
+2026-11-24T14:58:45.494237+00:00,svq1,67112,Vino tinto cosecha Comportillo DO Rioja,Vino tinto,Botella,0.75,l,2.60,3.467,L
+2026-11-24T14:58:45.494237+00:00,svq1,67123,Vino blanco dulce Finca La Malcriada DO Valencia,Vino blanco,Botella,0.75,l,2.40,3.200,L
+2026-11-24T14:58:45.494237+00:00,svq1,67125,Vino blanco albariño Pazo de Orantes DO Rías Baixas,Vino blanco,Botella,0.75,l,5.35,7.134,L
+2026-11-24T14:58:45.494237+00:00,svq1,68130,Lechuga Iceberg,Lechuga y ensalada preparada,Pieza,1.0,ud,0.90,0.900,ud
+2026-11-24T14:58:45.494237+00:00,svq1,69173,Yuca,Verdura,Pieza,0.65,kg,2.15,3.300,kg
+2026-11-24T14:58:45.494237+00:00,svq1,69220,Coliflor,Verdura,Pieza,1.01,kg,2.07,2.050,kg
+2026-11-24T14:58:45.494237+00:00,svq1,69239,Batata,Verdura,Pieza,0.38,kg,0.97,2.550,kg
+2026-11-24T14:58:45.494237+00:00,svq1,69312,Pimiento verde,Verdura,Pieza,0.29,kg,0.81,2.800,kg
+2026-11-24T14:58:45.494237+00:00,svq1,69338,Calabacín verde,Verdura,Pieza,0.39,kg,0.74,1.900,kg
+2026-11-24T14:58:45.494237+00:00,svq1,69444,Tomate rosa,Verdura,Pieza,0.47,kg,1.60,3.400,kg
+2026-11-24T14:58:45.494237+00:00,svq1,69487,Rama de Tomates,Verdura,Granel,0.6,kg,1.62,2.700,kg
+2026-11-24T14:58:45.494237+00:00,svq1,69580,Brócoli,Verdura,Pieza,0.47,kg,0.94,2.000,kg
+2026-11-24T14:58:45.494237+00:00,svq1,69584,Pepino,Verdura,Pieza,0.25,kg,0.46,1.850,kg
+2026-11-24T14:58:45.494237+00:00,svq1,69937,Tomate ensalada,Verdura,Pieza,0.21,kg,0.57,2.700,kg
+2026-11-24T14:58:45.494237+00:00,svq1,69968,Tomate canario,Verdura,Pieza,0.13,kg,0.29,2.200,kg
+2026-11-24T14:58:45.494237+00:00,svq1,82717,Láminas sin corteza de pan de molde blanco Hacendado,Pan de molde y otras especialidades,Paquete,0.25,kg,2.00,8.000,kg
+2026-11-24T14:58:45.494237+00:00,svq1,86340,Vino tinto cosecha Fidencio DO La Mancha,Vino tinto,Botella,0.75,l,1.25,1.667,L
