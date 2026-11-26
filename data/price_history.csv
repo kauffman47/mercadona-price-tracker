@@ -7225,3 +7225,83 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-11-24T14:58:45.494237+00:00,svq1,69968,Tomate canario,Verdura,Pieza,0.13,kg,0.29,2.200,kg
 2026-11-24T14:58:45.494237+00:00,svq1,82717,Láminas sin corteza de pan de molde blanco Hacendado,Pan de molde y otras especialidades,Paquete,0.25,kg,2.00,8.000,kg
 2026-11-24T14:58:45.494237+00:00,svq1,86340,Vino tinto cosecha Fidencio DO La Mancha,Vino tinto,Botella,0.75,l,1.25,1.667,L
+2026-11-26T14:00:19.858568+00:00,svq1,13913,Dentífrico Pro-Expert Oral-B sabor menta especiada,Higiene bucal,Tubo,0.075,l,2.50,3.334,100 ml
+2026-11-26T14:00:19.858568+00:00,svq1,13931,"Cerveza 0,0% sin alcohol Cruzcampo",Cerveza sin alcohol,Botellín,0.25,l,0.50,2.000,L
+2026-11-26T14:00:19.858568+00:00,svq1,13969,Sorbete corporal Posidonia Deliplus,Cuidado corporal,Tarro,0.3,l,1.90,0.634,100 g
+2026-11-26T14:00:19.858568+00:00,svq1,17611,Sardina sin limpiar,Pescado fresco,Bandeja,1.0,kg,6.00,6.000,kg
+2026-11-26T14:00:19.858568+00:00,svq1,17620,Bomba de carrillada vacuno con bechamel,Empanados y elaborados,Bandeja,0.255,kg,3.20,12.550,kg
+2026-11-26T14:00:19.858568+00:00,svq1,17687,Eau de toilette mujer Wonder Aqua Royale,Perfume y colonia,Frasco,0.2,l,6.50,3.250,100 ml
+2026-11-26T14:00:19.858568+00:00,svq1,17688,Eau de toilette hombre Faris Aqua Royale,Perfume y colonia,Frasco,0.2,l,6.50,3.250,100 ml
+2026-11-26T14:00:19.858568+00:00,svq1,18176,Lote mujer Wonder Aqua Royale,Perfume y colonia,Caja,1.0,ud,8.00,8.000,ud
+2026-11-26T14:00:19.858568+00:00,svq1,18183,Lote hombre Faris Aqua Royale,Perfume y colonia,Caja,1.0,ud,8.00,8.000,ud
+2026-11-26T14:00:19.858568+00:00,svq1,18586,Aceite de oliva virgen extra Hacendado,"Aceite, vinagre y sal",Spray,0.4,l,4.00,10.000,L
+2026-11-26T14:00:19.858568+00:00,svq1,18750,Mascarilla facial Navideña Cookie Mask Deliplus con extracto de cacao,Cuidado e higiene facial,Paquete,1.0,ud,2.00,2.000,ud
+2026-11-26T14:00:19.858568+00:00,svq1,18795,Detergente ropa jabón natural de Marsella Bosque Verde líquido,Detergente y suavizante ropa,Botella,3.0,l,3.50,0.059,lv
+2026-11-26T14:00:19.858568+00:00,svq1,18825,Masa fresca pizza de cereales y semillas Hacendado,Pizzas,,0.56,kg,2.50,4.465,kg
+2026-11-26T14:00:19.858568+00:00,svq1,18889,Aceitunas verdes Dcoop partidas al natural,Aceitunas y encurtidos,Bote,0.8,kg,3.90,9.750,kg
+2026-11-26T14:00:19.858568+00:00,svq1,20260,Yogur natural Danone,Yogures naturales y sabores,Pack-8,0.96,kg,1.70,1.771,kg
+2026-11-26T14:00:19.858568+00:00,svq1,20709,Bebida láctea natural Actimel 0% MG 0% azúcares añadidos,Yogures líquidos,,1.2,kg,5.99,4.992,kg
+2026-11-26T14:00:19.858568+00:00,svq1,20738,Bebida láctea natural Actimel,Yogures líquidos,,1.2,kg,5.99,4.992,kg
+2026-11-26T14:00:19.858568+00:00,svq1,20940,Bebida láctea natural Danacol 0% azúcares añadidos 0% MG,Yogures líquidos,,1.0,kg,5.90,5.900,kg
+2026-11-26T14:00:19.858568+00:00,svq1,20941,Bebida láctea de fresa Danacol 0% azúcares añadidos 0% MG,Yogures líquidos,,1.0,kg,5.90,5.900,kg
+2026-11-26T14:00:19.858568+00:00,svq1,21404,"Lágrimas hidratantes para los ojos Deliplus con hialuronato sódico 0,2%",Parafarmacia,Caja,1.0,ud,5.40,0.180,ud
+2026-11-26T14:00:19.858568+00:00,svq1,21544,Champú Hydra revitaliza Pantene cabello muy seco,Champú,Bote,0.3,l,3.55,1.184,100 ml
+2026-11-26T14:00:19.858568+00:00,svq1,21763,Eau de toilette mujer Verdant Aqua Royale,Perfume y colonia,Frasco,0.2,l,6.50,3.250,100 ml
+2026-11-26T14:00:19.858568+00:00,svq1,21764,Eau de toilette mujer Amber Aqua Royale,Perfume y colonia,Frasco,0.2,l,6.50,3.250,100 ml
+2026-11-26T14:00:19.858568+00:00,svq1,21765,Eau de toilette hombre Woods Aqua Royale,Perfume y colonia,Frasco,0.2,l,6.50,3.250,100 ml
+2026-11-26T14:00:19.858568+00:00,svq1,21766,Eau de toilette hombre Vitae Aqua Royale,Perfume y colonia,Frasco,0.2,l,6.50,3.250,100 ml
+2026-11-26T14:00:19.858568+00:00,svq1,21808,Tinto de verano zero limón Casón Histórico,Tinto de verano y sangría,Botella,1.5,l,1.15,0.767,L
+2026-11-26T14:00:19.858568+00:00,svq1,23476,Bífidus natural edulcorado probióticos Activia 0% MG 0% azúcares añadidos,Bífidus,,0.96,kg,3.30,3.438,kg
+2026-11-26T14:00:19.858568+00:00,svq1,23477,Bífidus natural probióticos Activia 0% MG  0% azúcares añadidos,Bífidus,,0.96,kg,3.30,3.438,kg
+2026-11-26T14:00:19.858568+00:00,svq1,24267,Camarón boreal cocido y pelado Royal Greenland ultracongelado,Marisco,Paquete,0.2,kg,4.50,22.500,kg
+2026-11-26T14:00:19.858568+00:00,svq1,24547,Bebida energética Red Bull,Isotónico y energético,,2.0,l,10.64,5.320,L
+2026-11-26T14:00:19.858568+00:00,svq1,24608,Gambón grande congelado,Marisco,Caja,2.0,kg,18.00,9.000,kg
+2026-11-26T14:00:19.858568+00:00,svq1,24712,Langostino crudo Hacendado ultracongelado,Marisco,Caja,,kg,5.50,9.167,kg
+2026-11-26T14:00:19.858568+00:00,svq1,25353,Preparado solomillo de pavo marinado congelado,Carne congelada,Paquete,0.35,kg,2.73,7.800,kg
+2026-11-26T14:00:19.858568+00:00,svq1,26981,Boquerón sin limpiar,Pescado fresco,Bandeja,0.375,kg,3.38,9.000,kg
+2026-11-26T14:00:19.858568+00:00,svq1,27360,"Cerveza 0,0% sin alcohol Cruzcampo",Cerveza sin alcohol,,1.5,l,2.64,1.760,L
+2026-11-26T14:00:19.858568+00:00,svq1,30096,Langostino cocido,Marisco,Bandeja,1.0,kg,8.90,8.900,kg
+2026-11-26T14:00:19.858568+00:00,svq1,3026,Papaya,Fruta,Pieza,0.62,kg,3.26,5.250,kg
+2026-11-26T14:00:19.858568+00:00,svq1,3028,Manzana Golden,Fruta,Pieza,0.21,kg,0.42,2.000,kg
+2026-11-26T14:00:19.858568+00:00,svq1,3050,Mango,Fruta,Pieza,0.39,kg,1.13,2.900,kg
+2026-11-26T14:00:19.858568+00:00,svq1,3076,Piña,Fruta,Pieza,2.16,kg,4.10,1.900,kg
+2026-11-26T14:00:19.858568+00:00,svq1,3119,Pera Conferencia,Fruta,Pieza,0.2,kg,0.50,2.500,kg
+2026-11-26T14:00:19.858568+00:00,svq1,3210,Limón,Fruta,Pieza,0.23,kg,0.58,2.500,kg
+2026-11-26T14:00:19.858568+00:00,svq1,3506,Melón piel de sapo,Fruta,Pieza,3.08,kg,6.78,2.200,kg
+2026-11-26T14:00:19.858568+00:00,svq1,3515,Medio melón piel de sapo,Fruta,1/2 Pieza,1.46,kg,3.80,2.600,kg
+2026-11-26T14:00:19.858568+00:00,svq1,35839,Salsa Original Ligeresa,"Mayonesa, ketchup y mostaza",Tarro,0.425,l,2.15,5.059,L
+2026-11-26T14:00:19.858568+00:00,svq1,35840,Mayonesa Hellmann's,"Mayonesa, ketchup y mostaza",Tarro,0.45,l,2.65,5.889,L
+2026-11-26T14:00:19.858568+00:00,svq1,35926,Colgador WC Power Activ Pino Bref,Limpieza baño y WC,Paquete,0.1,kg,2.45,24.500,kg
+2026-11-26T14:00:19.858568+00:00,svq1,35964,Desodorante original Dove antitranspirante,Desodorante,Spray,0.2,l,3.40,1.700,100 ml
+2026-11-26T14:00:19.858568+00:00,svq1,35965,Desodorante roll-on original Dove antitranspirante,Desodorante,,0.05,l,2.15,4.300,100 ml
+2026-11-26T14:00:19.858568+00:00,svq1,3820,Kiwi verde,Fruta,Pieza,0.1,kg,0.47,4.650,kg
+2026-11-26T14:00:19.858568+00:00,svq1,3915,Granada,Fruta,Pieza,0.47,kg,1.41,3.000,kg
+2026-11-26T14:00:19.858568+00:00,svq1,44398,Desodorante invisible black + white Rexona antimanchas,Desodorante,Spray,0.2,l,2.25,1.125,100 ml
+2026-11-26T14:00:19.858568+00:00,svq1,44399,Desodorante cobalt dry Rexona Men antitranspirante,Desodorante,Spray,0.2,l,2.25,1.125,100 ml
+2026-11-26T14:00:19.858568+00:00,svq1,44400,Desodorante invisible ice fresh Rexona Men antitranspirante y antimanchas,Desodorante,Spray,0.2,l,2.25,1.125,100 ml
+2026-11-26T14:00:19.858568+00:00,svq1,52853,Cerveza de trigo Paulaner,Cerveza,Pack-6,1.98,l,8.10,4.091,L
+2026-11-26T14:00:19.858568+00:00,svq1,52854,Cerveza de trigo Paulaner,Cerveza,Botellín,0.33,l,1.35,4.091,L
+2026-11-26T14:00:19.858568+00:00,svq1,62501,Muslitos de surimi Hacendado ultracongelados,Rebozados,Paquete,0.45,kg,2.65,5.889,kg
+2026-11-26T14:00:19.858568+00:00,svq1,62502,Palitos de surimi Hacendado,Marisco,Paquete,0.46,kg,1.90,4.131,kg
+2026-11-26T14:00:19.858568+00:00,svq1,62503,Delicias del mar de surimi Hacendado,Marisco,Bandeja,0.25,kg,1.90,7.600,kg
+2026-11-26T14:00:19.858568+00:00,svq1,63144,Langostino caballitos rebozados Hacendado ultracongelados,Rebozados,Paquete,0.3,kg,3.15,10.500,kg
+2026-11-26T14:00:19.858568+00:00,svq1,63161,Rabas empanadas Hacendado ultracongeladas,Rebozados,Paquete,0.5,kg,3.90,7.800,kg
+2026-11-26T14:00:19.858568+00:00,svq1,68131,Judía verde plana,Verdura,Paquete,0.35,kg,1.70,4.858,kg
+2026-11-26T14:00:19.858568+00:00,svq1,69066,Patata,Verdura,Pieza,0.22,kg,0.42,1.900,kg
+2026-11-26T14:00:19.858568+00:00,svq1,69173,Yuca,Verdura,Pieza,0.62,kg,2.05,3.300,kg
+2026-11-26T14:00:19.858568+00:00,svq1,69220,Coliflor,Verdura,Pieza,1.05,kg,2.15,2.050,kg
+2026-11-26T14:00:19.858568+00:00,svq1,69312,Pimiento verde,Verdura,Pieza,0.31,kg,0.87,2.800,kg
+2026-11-26T14:00:19.858568+00:00,svq1,69444,Tomate rosa,Verdura,Pieza,0.5,kg,1.70,3.400,kg
+2026-11-26T14:00:19.858568+00:00,svq1,69487,Rama de Tomates,Verdura,Granel,0.61,kg,1.65,2.700,kg
+2026-11-26T14:00:19.858568+00:00,svq1,69580,Brócoli,Verdura,Pieza,0.46,kg,0.92,2.000,kg
+2026-11-26T14:00:19.858568+00:00,svq1,69878,Judía verde redonda,Verdura,Bandeja,0.5,kg,2.85,5.700,kg
+2026-11-26T14:00:19.858568+00:00,svq1,69937,Tomate ensalada,Verdura,Pieza,0.19,kg,0.51,2.700,kg
+2026-11-26T14:00:19.858568+00:00,svq1,69968,Tomate canario,Verdura,Pieza,0.14,kg,0.31,2.200,kg
+2026-11-26T14:00:19.858568+00:00,svq1,82850,Pulpo cocido,Pescado fresco,Bandeja,0.35,kg,12.60,36.000,kg
+2026-11-26T14:00:19.858568+00:00,svq1,86379,Lavavajillas Total Somat en gel 5 en 1,Limpieza vajilla,Botella,0.576,l,4.95,0.155,lv
+2026-11-26T14:00:19.858568+00:00,svq1,87163,Filete de rodaballo,Pescado fresco,Bandeja,0.25,kg,8.00,32.000,kg
+2026-11-26T14:00:19.858568+00:00,svq1,87208,Filete de salmón,Pescado fresco,Bandeja,0.85,kg,17.00,20.000,kg
+2026-11-26T14:00:19.858568+00:00,svq1,87775,Patas de pulpo cocido,Pescado fresco,Bandeja,0.25,kg,10.25,41.000,kg
+2026-11-26T14:00:19.858568+00:00,svq1,87916,Sardina sin limpiar,Pescado fresco,Bandeja,0.4,kg,2.40,6.000,kg
+2026-11-26T14:00:19.858568+00:00,svq1,87929,Boquerón limpio sin cabeza,Pescado fresco,Bandeja,0.3,kg,3.90,13.000,kg
+2026-11-26T14:00:19.858568+00:00,svq1,87930,Boquerón limpio sin espina,Pescado fresco,Bandeja,0.2,kg,4.40,22.000,kg
