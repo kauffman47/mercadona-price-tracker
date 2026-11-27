@@ -7305,3 +7305,42 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-11-26T14:00:19.858568+00:00,svq1,87916,Sardina sin limpiar,Pescado fresco,Bandeja,0.4,kg,2.40,6.000,kg
 2026-11-26T14:00:19.858568+00:00,svq1,87929,Boquerón limpio sin cabeza,Pescado fresco,Bandeja,0.3,kg,3.90,13.000,kg
 2026-11-26T14:00:19.858568+00:00,svq1,87930,Boquerón limpio sin espina,Pescado fresco,Bandeja,0.2,kg,4.40,22.000,kg
+2026-11-27T13:59:17.518893+00:00,svq1,12055,Vino blanco Croft Twist,Vino blanco,Botella,0.75,l,7.00,9.334,L
+2026-11-27T13:59:17.518893+00:00,svq1,13404,Salteado de pollo Hacendado ultracongelado,Fruta y verdura,Paquete,0.45,kg,1.95,4.334,kg
+2026-11-27T13:59:17.518893+00:00,svq1,13611,Licor manzana verde sin alcohol Pi.omka,Licores,Botella,0.7,l,3.00,4.286,L
+2026-11-27T13:59:17.518893+00:00,svq1,13875,Vino tinto tempranillo reserva Pata Negra DO Valdepeñas,Vino tinto,Botella,0.75,l,2.25,3.000,L
+2026-11-27T13:59:17.518893+00:00,svq1,16461,Tónica original Schweppes,Tónica y bitter,Botella,1.0,l,1.60,1.600,L
+2026-11-27T13:59:17.518893+00:00,svq1,18681,Cabecero de lomo Coppa Hacendado,Embutido curado,Paquete,0.115,kg,2.95,25.653,kg
+2026-11-27T13:59:17.518893+00:00,svq1,27357,Cerveza especial Estrella Galicia,Cerveza,Lata,0.33,l,0.79,2.394,L
+2026-11-27T13:59:17.518893+00:00,svq1,28401,Vermouth rojo Martini,Licores,Botella,1.0,l,11.90,11.900,L
+2026-11-27T13:59:17.518893+00:00,svq1,28724,Licor de hierbas Jägermeister,Licores,Botella,0.7,l,14.25,20.358,L
+2026-11-27T13:59:17.518893+00:00,svq1,28731,Ron añejo Negrita,Licores,Botella,0.7,l,8.95,12.786,L
+2026-11-27T13:59:17.518893+00:00,svq1,28951,Cava semi seco Señorío De Requena,Sidra y cava,Botella,0.75,l,3.30,4.400,L
+2026-11-27T13:59:17.518893+00:00,svq1,3026,Papaya,Fruta,Pieza,0.61,kg,3.20,5.250,kg
+2026-11-27T13:59:17.518893+00:00,svq1,3050,Mango,Fruta,Pieza,0.38,kg,1.10,2.900,kg
+2026-11-27T13:59:17.518893+00:00,svq1,3076,Piña,Fruta,Pieza,2.17,kg,4.12,1.900,kg
+2026-11-27T13:59:17.518893+00:00,svq1,3132,Plátano macho,Fruta,Pieza,0.28,kg,0.81,2.900,kg
+2026-11-27T13:59:17.518893+00:00,svq1,3506,Melón piel de sapo,Fruta,Pieza,3.18,kg,7.00,2.200,kg
+2026-11-27T13:59:17.518893+00:00,svq1,3515,Medio melón piel de sapo,Fruta,1/2 Pieza,1.52,kg,3.95,2.600,kg
+2026-11-27T13:59:17.518893+00:00,svq1,35909,Bombones cereza al licor Hacendado con chocolate,Chocolate,Paquete,0.15,kg,2.00,13.334,kg
+2026-11-27T13:59:17.518893+00:00,svq1,36017,Turrón duro de almendras Hacendado,Turrones,Tableta,0.25,kg,2.75,11.000,kg
+2026-11-27T13:59:17.518893+00:00,svq1,36143,Turrón de pistacho Hacendado,Turrones,Tableta,0.15,kg,2.75,18.334,kg
+2026-11-27T13:59:17.518893+00:00,svq1,3820,Kiwi verde,Fruta,Pieza,0.1,kg,0.34,3.350,kg
+2026-11-27T13:59:17.518893+00:00,svq1,3832,Kiwis verdes,Fruta,Bandeja,1.1,kg,3.58,3.250,kg
+2026-11-27T13:59:17.518893+00:00,svq1,3915,Granada,Fruta,Pieza,0.46,kg,1.38,3.000,kg
+2026-11-27T13:59:17.518893+00:00,svq1,52455,Piruleta de chocolate Navidad Hacendado,Chocolate,,0.035,kg,1.35,3.858,100 g
+2026-11-27T13:59:17.518893+00:00,svq1,5330,Lenteja pardina Hacendado,Legumbres,Paquete,1.0,kg,1.75,1.750,kg
+2026-11-27T13:59:17.518893+00:00,svq1,6040,Longaniza magro fresca,Embutido,Bandeja,0.535,kg,3.00,5.600,kg
+2026-11-27T13:59:17.518893+00:00,svq1,6041,Longaniza fresca de pollo,Embutido,Bandeja,0.55,kg,3.93,7.150,kg
+2026-11-27T13:59:17.518893+00:00,svq1,61368,Espinacas a la crema Hacendado ultracongeladas,Fruta y verdura,Paquete,0.45,kg,2.10,4.667,kg
+2026-11-27T13:59:17.518893+00:00,svq1,66586,Cerveza especial Estrella Galicia,Cerveza,Pack-10,3.3,l,7.60,2.304,L
+2026-11-27T13:59:17.518893+00:00,svq1,69173,Yuca,Verdura,Pieza,0.61,kg,2.01,3.300,kg
+2026-11-27T13:59:17.518893+00:00,svq1,69220,Coliflor,Verdura,Pieza,1.07,kg,2.19,2.050,kg
+2026-11-27T13:59:17.518893+00:00,svq1,69251,Col lombarda,Verdura,Pieza,0.82,kg,1.64,2.000,kg
+2026-11-27T13:59:17.518893+00:00,svq1,69310,Pimiento rojo,Verdura,Pieza,0.31,kg,0.90,2.900,kg
+2026-11-27T13:59:17.518893+00:00,svq1,69326,Berenjena,Verdura,Pieza,0.43,kg,0.95,2.200,kg
+2026-11-27T13:59:17.518893+00:00,svq1,69443,Pimiento verde freír,Verdura,Pieza,0.09,kg,0.23,2.500,kg
+2026-11-27T13:59:17.518893+00:00,svq1,69444,Tomate rosa,Verdura,Pieza,0.52,kg,1.77,3.400,kg
+2026-11-27T13:59:17.518893+00:00,svq1,69487,Rama de Tomates,Verdura,Granel,0.59,kg,1.59,2.700,kg
+2026-11-27T13:59:17.518893+00:00,svq1,69937,Tomate ensalada,Verdura,Pieza,0.18,kg,0.49,2.700,kg
+2026-11-27T13:59:17.518893+00:00,svq1,71533,Gamuzas atrapa polvo Bosque Verde,Utensilios de limpieza y calzado,Paquete,30.0,ud,1.80,0.060,ud
