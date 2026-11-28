@@ -7344,3 +7344,56 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-11-27T13:59:17.518893+00:00,svq1,69487,Rama de Tomates,Verdura,Granel,0.59,kg,1.59,2.700,kg
 2026-11-27T13:59:17.518893+00:00,svq1,69937,Tomate ensalada,Verdura,Pieza,0.18,kg,0.49,2.700,kg
 2026-11-27T13:59:17.518893+00:00,svq1,71533,Gamuzas atrapa polvo Bosque Verde,Utensilios de limpieza y calzado,Paquete,30.0,ud,1.80,0.060,ud
+2026-11-28T13:13:43.820238+00:00,svq1,11499,Paté de cerdo ibérico con trufa negra Hacendado,Paté y sobrasada,Lata,0.13,kg,2.10,16.154,kg
+2026-11-28T13:13:43.820238+00:00,svq1,17611,Sardina sin limpiar,Pescado fresco,Bandeja,1.0,kg,5.00,5.000,kg
+2026-11-28T13:13:43.820238+00:00,svq1,17986,Gel fijador cabello con aloe vera Nature Deliplus 0% alcohol,Fijación cabello,Bote,0.4,l,2.95,0.738,100 ml
+2026-11-28T13:13:43.820238+00:00,svq1,18173.1,Pan integral de trigo 100%,Pan de horno,,0.65,kg,1.85,2.847,kg
+2026-11-28T13:13:43.820238+00:00,svq1,18173.2,Pan integral de trigo 100% rebanado,Pan de horno,,0.65,kg,1.85,2.847,kg
+2026-11-28T13:13:43.820238+00:00,svq1,18261,Pan tostado canapé Hacendado,Pan tostado y rallado,Paquete,0.1,kg,1.05,10.500,kg
+2026-11-28T13:13:43.820238+00:00,svq1,18293,Delicias de queso Hacendado de papaya rellenas de mermelada y de piña rellenas con crema de mango,"Queso untable, fresco y especialidades",Bandeja,0.21,kg,3.75,17.858,kg
+2026-11-28T13:13:43.820238+00:00,svq1,18326,Maquinilla depilación desechable Gillette Venus 2 hojas Simply Smooth,Depilación,Paquete,1.0,ud,4.95,0.413,ud
+2026-11-28T13:13:43.820238+00:00,svq1,18790,Medias noches,Bollería de horno,Paquete,0.18,kg,1.95,10.834,kg
+2026-11-28T13:13:43.820238+00:00,svq1,18891,Parches hidrogel para ojos con péptidos Deliplus,Cuidado e higiene facial,Paquete,2.0,ud,1.75,0.875,ud
+2026-11-28T13:13:43.820238+00:00,svq1,18998,Queso viejo de oveja con ajo negro Hacendado,"Queso curado, semicurado y tierno",Pieza,0.23,kg,4.90,21.300,kg
+2026-11-28T13:13:43.820238+00:00,svq1,21435,Longaniza de Pascua extra Hacendado,Embutido curado,Paquete,0.18,kg,2.80,15.556,kg
+2026-11-28T13:13:43.820238+00:00,svq1,21545,Mascarilla Hydra revitaliza Pantene cabello muy seco,Acondicionador y mascarilla,Tarro,0.2,l,2.85,1.425,100 ml
+2026-11-28T13:13:43.820238+00:00,svq1,22427,Paté de foie de pato con cebolla caramelizada Hacendado,Paté y sobrasada,Paquete,0.1,kg,2.30,23.000,kg
+2026-11-28T13:13:43.820238+00:00,svq1,23073,Salsa cocktail Hacendado,Otras salsas,Tarro,0.5,l,1.40,2.800,L
+2026-11-28T13:13:43.820238+00:00,svq1,28006,Cava semi seco Freixenet,Sidra y cava,Botella,0.75,l,6.50,8.667,L
+2026-11-28T13:13:43.820238+00:00,svq1,28371,Licor de guindas Miura,Licores,Botella,0.7,l,11.00,15.715,L
+2026-11-28T13:13:43.820238+00:00,svq1,28801,Sidra extra El Gaitero,Sidra y cava,Botella,0.75,l,3.60,4.800,L
+2026-11-28T13:13:43.820238+00:00,svq1,28811,Sidra El Gaitero,Sidra y cava,Botella,0.75,l,2.80,3.734,L
+2026-11-28T13:13:43.820238+00:00,svq1,28908,Cava brut nature Jaume Serra,Sidra y cava,Botella,0.75,l,3.95,5.267,L
+2026-11-28T13:13:43.820238+00:00,svq1,28936,Cava semi seco Bonaval,Sidra y cava,Botella,0.75,l,3.80,5.067,L
+2026-11-28T13:13:43.820238+00:00,svq1,3021,Manzana Granny Smith,Fruta,Pieza,0.18,kg,0.45,2.500,kg
+2026-11-28T13:13:43.820238+00:00,svq1,3026,Papaya,Fruta,Pieza,0.64,kg,3.36,5.250,kg
+2026-11-28T13:13:43.820238+00:00,svq1,3362,Zumo de naranja recién exprimido Hacendado,Naranja,Botella,1.0,l,4.95,4.950,L
+2026-11-28T13:13:43.820238+00:00,svq1,3363,Zumo de naranja recién exprimido Hacendado,Naranja,Botella,0.5,l,2.95,5.900,L
+2026-11-28T13:13:43.820238+00:00,svq1,3506,Melón piel de sapo,Fruta,Pieza,3.23,kg,7.11,2.200,kg
+2026-11-28T13:13:43.820238+00:00,svq1,3515,Medio melón piel de sapo,Fruta,1/2 Pieza,1.55,kg,4.03,2.600,kg
+2026-11-28T13:13:43.820238+00:00,svq1,3914,Kaki,Fruta,Pieza,0.3,kg,0.65,2.150,kg
+2026-11-28T13:13:43.820238+00:00,svq1,3915,Granada,Fruta,Pieza,0.47,kg,1.41,3.000,kg
+2026-11-28T13:13:43.820238+00:00,svq1,39702,Bebida zumo de frutas con gas Magic sin alcohol,Refresco de naranja y de limón,Botella,0.75,l,2.50,3.334,L
+2026-11-28T13:13:43.820238+00:00,svq1,50160,Queso fresco mascarpone de vaca Hacendado,"Queso untable, fresco y especialidades",Tarrina,0.5,kg,4.65,9.300,kg
+2026-11-28T13:13:43.820238+00:00,svq1,52160,Bloc foie gras de pato Martiko,Paté y sobrasada,Lata,0.13,kg,6.75,51.924,kg
+2026-11-28T13:13:43.820238+00:00,svq1,52166,Foie gras entero de pato mi cuit Martiko,Paté y sobrasada,Tarro,0.2,kg,14.95,74.750,kg
+2026-11-28T13:13:43.820238+00:00,svq1,5250,Zumo de naranja recién exprimido Hacendado,Naranja,Botella,0.25,l,1.95,7.800,L
+2026-11-28T13:13:43.820238+00:00,svq1,53523,Jamón de pato curado Martiko lonchas,Jamón serrano,Paquete,0.05,kg,3.00,60.000,kg
+2026-11-28T13:13:43.820238+00:00,svq1,59128,Dátiles con bacón La Selva,Bacón y salchichas,Pack-2,0.15,kg,3.20,21.334,kg
+2026-11-28T13:13:43.820238+00:00,svq1,59913,Surtido paté de pato Hacendado,Paté y sobrasada,Bandeja,0.25,kg,4.85,19.400,kg
+2026-11-28T13:13:43.820238+00:00,svq1,69173,Yuca,Verdura,Pieza,0.6,kg,1.98,3.300,kg
+2026-11-28T13:13:43.820238+00:00,svq1,69239,Batata,Verdura,Pieza,0.37,kg,0.94,2.550,kg
+2026-11-28T13:13:43.820238+00:00,svq1,69251,Col lombarda,Verdura,Pieza,0.84,kg,1.68,2.000,kg
+2026-11-28T13:13:43.820238+00:00,svq1,69326,Berenjena,Verdura,Pieza,0.44,kg,0.97,2.200,kg
+2026-11-28T13:13:43.820238+00:00,svq1,69444,Tomate rosa,Verdura,Pieza,0.53,kg,1.80,3.400,kg
+2026-11-28T13:13:43.820238+00:00,svq1,69580,Brócoli,Verdura,Pieza,0.45,kg,0.90,2.000,kg
+2026-11-28T13:13:43.820238+00:00,svq1,69937,Tomate ensalada,Verdura,Pieza,0.2,kg,0.54,2.700,kg
+2026-11-28T13:13:43.820238+00:00,svq1,8175,Manzana roja acidulce,Fruta,Pieza,0.24,kg,0.58,2.400,kg
+2026-11-28T13:13:43.820238+00:00,svq1,82901,Volovanes Confiletas,Pan tostado y rallado,Paquete,0.15,kg,2.00,13.334,kg
+2026-11-28T13:13:43.820238+00:00,svq1,82902,Mini volovanes Confiletas,Pan tostado y rallado,Paquete,0.06,kg,1.75,29.167,kg
+2026-11-28T13:13:43.820238+00:00,svq1,82907,Mini tartaletas Confiletas,Pan tostado y rallado,Paquete,0.112,kg,1.75,15.625,kg
+2026-11-28T13:13:43.820238+00:00,svq1,87025,Roscón de Reyes relleno con crema congelado,Tartas y churros,Caja,0.8,kg,9.30,11.625,kg
+2026-11-28T13:13:43.820238+00:00,svq1,87028,Roscón de Reyes Dúo relleno de preparado a base de nata y cacao Hacendado congelado,Tartas y churros,Caja,0.8,kg,9.30,11.625,kg
+2026-11-28T13:13:43.820238+00:00,svq1,87029,Roscón de Reyes sin relleno congelado,Tartas y churros,Caja,0.4,kg,6.30,15.750,kg
+2026-11-28T13:13:43.820238+00:00,svq1,87700,Tronco de Navidad de trufa congelado,Tartas y churros,,0.52,kg,7.00,13.462,kg
+2026-11-28T13:13:43.820238+00:00,svq1,87916,Sardina sin limpiar,Pescado fresco,Bandeja,0.4,kg,2.00,5.000,kg
