@@ -7413,3 +7413,64 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-11-29T13:31:19.772541+00:00,svq1,69487,Rama de Tomates,Verdura,Granel,0.6,kg,1.62,2.700,kg
 2026-11-29T13:31:19.772541+00:00,svq1,69968,Tomate canario,Verdura,Pieza,0.15,kg,0.33,2.200,kg
 2026-11-29T13:31:19.772541+00:00,svq1,8175,Manzana roja acidulce,Fruta,Pieza,0.23,kg,0.55,2.400,kg
+2026-11-30T15:42:19.113627+00:00,svq1,10043,Batido de chocolate 90% leche Puleva,Leche y bebidas vegetales,Pack-6,1.2,l,2.75,2.292,L
+2026-11-30T15:42:19.113627+00:00,svq1,10146,Bebida láctea Omega 3 Puleva con leche desnatada,Leche y bebidas vegetales,,6.0,l,11.34,1.890,L
+2026-11-30T15:42:19.113627+00:00,svq1,10281,Bebida láctea Omega 3 Puleva con nueces y leche desnatada,Leche y bebidas vegetales,Pack-6,6.0,l,11.70,1.950,L
+2026-11-30T15:42:19.113627+00:00,svq1,10282,Bebida láctea Omega 3 Puleva con nueces y leche desnatada,Leche y bebidas vegetales,Brik,1.0,l,1.95,1.950,L
+2026-11-30T15:42:19.113627+00:00,svq1,10884,Bebida láctea Omega 3 Puleva con leche desnatada,Leche y bebidas vegetales,Brik,1.0,l,1.89,1.890,L
+2026-11-30T15:42:19.113627+00:00,svq1,11517,Mousse de pato con pimienta verde Hacendado,Paté y sobrasada,Paquete,0.1,kg,1.75,17.500,kg
+2026-11-30T15:42:19.113627+00:00,svq1,11548,Roscón de Reyes sin relleno Hacendado sin gluten y sin lactosa,Tartas y churros,Caja,0.36,kg,9.50,26.389,kg
+2026-11-30T15:42:19.113627+00:00,svq1,11855,Café molido descafeinado natural Saimaza,Café molido y en grano,Paquete,0.25,kg,3.50,14.000,kg
+2026-11-30T15:42:19.113627+00:00,svq1,12526,Barritas de barquillo Huesitos bañadas de chocolate con leche,Chocolate,Paquete,0.2,kg,2.50,12.500,kg
+2026-11-30T15:42:19.113627+00:00,svq1,14470,Peras Conferencia,Fruta,,1.06,kg,2.12,2.000,kg
+2026-11-30T15:42:19.113627+00:00,svq1,14713,Barritas de avena y chocolate negro Crunchy Nature Valley,Cereales,Caja,0.21,kg,2.60,12.381,kg
+2026-11-30T15:42:19.113627+00:00,svq1,14988,Cerveza negra Ambar,Cerveza,,1.98,l,6.12,3.091,L
+2026-11-30T15:42:19.113627+00:00,svq1,14989,Cerveza negra Ambar,Cerveza,Lata,0.33,l,1.02,3.091,L
+2026-11-30T15:42:19.113627+00:00,svq1,16285,Barritas de barquillo Kit-Kat bañadas de chocolate con leche,Chocolate,Paquete,0.1245,kg,2.15,17.270,kg
+2026-11-30T15:42:19.113627+00:00,svq1,18239,Kit Makeup Rainbow Deliplus,Colorete y polvos,,1.0,ud,14.50,14.500,ud
+2026-11-30T15:42:19.113627+00:00,svq1,18319,Mousse de carne y pescado Gourmet Gold gato adulto Purina,Gato,Tarrina,0.34,kg,3.35,9.853,kg
+2026-11-30T15:42:19.113627+00:00,svq1,20321,Preparado lácteo con cereales y frutas Peques 3 Puleva,Alimentación infantil,,0.6,l,2.00,3.334,L
+2026-11-30T15:42:19.113627+00:00,svq1,21646,Pechuga pavo cocida extrafino Hacendado lonchas,Aves y jamón cocido,Paquete,0.15,kg,2.75,18.334,kg
+2026-11-30T15:42:19.113627+00:00,svq1,21985,Cacao soluble instantáneo Nesquik,Cacao soluble y chocolate a la taza,Caja,2.5,kg,12.95,5.180,kg
+2026-11-30T15:42:19.113627+00:00,svq1,22701,Crema de queso brie con trufa Hacendado,"Queso untable, fresco y especialidades",Tarrina,0.15,kg,1.75,11.667,kg
+2026-11-30T15:42:19.113627+00:00,svq1,22783,Refresco cola Pepsi zero azúcar,Refresco de cola,,3.96,l,9.60,2.425,L
+2026-11-30T15:42:19.113627+00:00,svq1,22975,Paté vino de Oporto Hacendado,Paté y sobrasada,Paquete,0.1,kg,1.80,18.000,kg
+2026-11-30T15:42:19.113627+00:00,svq1,27136,Cerveza especial Mahou,Cerveza,Lata,0.33,l,0.91,2.758,L
+2026-11-30T15:42:19.113627+00:00,svq1,27493,Refresco cola Pepsi,Refresco de cola,Lata,0.33,l,0.85,2.576,L
+2026-11-30T15:42:19.113627+00:00,svq1,27660,Refresco cola Pepsi,Refresco de cola,Pack-12,3.96,l,9.60,2.425,L
+2026-11-30T15:42:19.113627+00:00,svq1,27759,Bebida Florida Sunny Delight,Refresco de té y sin gas,Botella,1.25,l,1.99,1.592,L
+2026-11-30T15:42:19.113627+00:00,svq1,28268,Refresco cola Pepsi zero azúcar,Refresco de cola,Lata,0.33,l,0.85,2.576,L
+2026-11-30T15:42:19.113627+00:00,svq1,2872,Burger de vacuno y cerdo,Hamburguesas y picadas,Bandeja,0.54,kg,4.00,7.408,kg
+2026-11-30T15:42:19.113627+00:00,svq1,29368,Cerveza Pilsen Cruzcampo,Cerveza,Pack-12,3.0,l,6.48,2.160,L
+2026-11-30T15:42:19.113627+00:00,svq1,29411,Cerveza Pilsen Cruzcampo,Cerveza,Botellín,0.25,l,0.54,2.160,L
+2026-11-30T15:42:19.113627+00:00,svq1,3119,Pera Conferencia,Fruta,Pieza,0.19,kg,0.45,2.350,kg
+2026-11-30T15:42:19.113627+00:00,svq1,35397,Champú anticaspa Citric Ultrex cabello graso,Champú,Bote,0.36,l,2.50,0.695,100 ml
+2026-11-30T15:42:19.113627+00:00,svq1,35398,Champú anticaspa Menthol Ultrex todo tipo de cabello,Champú,Bote,0.36,l,2.50,0.695,100 ml
+2026-11-30T15:42:19.113627+00:00,svq1,35399,Champú y acondicionador anticaspa Classic 2 en 1 Ultrex todo tipo de cabello,Champú,Bote,0.36,l,2.50,0.695,100 ml
+2026-11-30T15:42:19.113627+00:00,svq1,4240,"Aceite de oliva 0,4º Hacendado","Aceite, vinagre y sal",Botella,1.0,l,3.50,3.500,L
+2026-11-30T15:42:19.113627+00:00,svq1,4241,"Aceite de oliva 0,4º Hacendado","Aceite, vinagre y sal",Garrafa,5.0,l,16.25,3.250,L
+2026-11-30T15:42:19.113627+00:00,svq1,4640,Aceite de oliva 1º Hacendado,"Aceite, vinagre y sal",Botella,1.0,l,3.70,3.700,L
+2026-11-30T15:42:19.113627+00:00,svq1,4641,Aceite de oliva 1º Hacendado,"Aceite, vinagre y sal",Garrafa,5.0,l,16.25,3.250,L
+2026-11-30T15:42:19.113627+00:00,svq1,4711,Aceite de oliva virgen Hacendado,"Aceite, vinagre y sal",Garrafa,3.0,l,10.45,3.484,L
+2026-11-30T15:42:19.113627+00:00,svq1,4717,Aceite de oliva virgen extra Hacendado,"Aceite, vinagre y sal",Garrafa,3.0,l,11.00,3.667,L
+2026-11-30T15:42:19.113627+00:00,svq1,4740,Aceite de oliva virgen extra Hacendado,"Aceite, vinagre y sal",Botella,1.0,l,4.00,4.000,L
+2026-11-30T15:42:19.113627+00:00,svq1,4749,Aceite de oliva virgen Hacendado,"Aceite, vinagre y sal",Botella,1.0,l,3.80,3.800,L
+2026-11-30T15:42:19.113627+00:00,svq1,53445,Salmón ahumado Hacendado,Salazones y ahumados,Pack-2,0.3,kg,10.50,35.000,kg
+2026-11-30T15:42:19.113627+00:00,svq1,5778,Surtido especial de patés La Cuina,Paté y sobrasada,Paquete,0.2,kg,2.95,14.750,kg
+2026-11-30T15:42:19.113627+00:00,svq1,5940,Castañas,Frutos secos y fruta desecada,Malla,0.5,kg,4.00,8.000,kg
+2026-11-30T15:42:19.113627+00:00,svq1,62037,Huevas de merluza cocidas Hacendado,Pescado fresco,Pieza,0.09,kg,1.80,20.000,kg
+2026-11-30T15:42:19.113627+00:00,svq1,66587,Cerveza especial Estrella Galicia,Cerveza,Pack-12,3.0,l,8.16,2.720,L
+2026-11-30T15:42:19.113627+00:00,svq1,67041,Cerveza Pilsen Cruzcampo,Cerveza,Pack-6,6.0,l,9.60,1.600,L
+2026-11-30T15:42:19.113627+00:00,svq1,67042,Cerveza Pilsen Cruzcampo,Cerveza,Botella,1.0,l,1.60,1.600,L
+2026-11-30T15:42:19.113627+00:00,svq1,69580,Brócoli,Verdura,Pieza,0.45,kg,1.22,2.700,kg
+2026-11-30T15:42:19.113627+00:00,svq1,69889,Judía verde plana,Verdura,Bandeja,0.75,kg,3.20,4.267,kg
+2026-11-30T15:42:19.113627+00:00,svq1,69976,Tomates negros,Verdura,,1.13,kg,2.94,2.600,kg
+2026-11-30T15:42:19.113627+00:00,svq1,7014,Caldo de pollo Avecrem en pastillas,Sopa y caldo,Caja,0.24,kg,2.65,11.042,kg
+2026-11-30T15:42:19.113627+00:00,svq1,7024,Caldo de pollo casero Gallina Blanca,Sopa y caldo,Brik,1.0,l,1.90,1.900,L
+2026-11-30T15:42:19.113627+00:00,svq1,86496,Bombones de chocolate con leche Lindor Lindt,Chocolate,Caja,0.2,kg,7.95,39.750,kg
+2026-11-30T15:42:19.113627+00:00,svq1,9034,Preparado lácteo con cereales crecimiento Peques 3 Puleva,Alimentación infantil,Brik,1.0,l,2.00,2.000,L
+2026-11-30T15:42:19.113627+00:00,svq1,9040,Preparado lácteo crecimiento Peques 3 Puleva,Alimentación infantil,Brik,1.0,l,2.00,2.000,L
+2026-11-30T15:42:19.113627+00:00,svq1,9049,Preparado lácteo crecimiento Peques 3 Puleva,Alimentación infantil,,6.0,l,12.00,2.000,L
+2026-11-30T15:42:19.113627+00:00,svq1,9057,Preparado lácteo con cereales crecimiento Peques 3 Puleva,Alimentación infantil,,6.0,l,12.00,2.000,L
+2026-11-30T15:42:19.113627+00:00,svq1,9407,Leche de continuación en polvo 2 Nativa Nestlé,Alimentación infantil,Bote,0.8,kg,12.95,16.188,kg
+2026-11-30T15:42:19.113627+00:00,svq1,9826,Cerveza especial Mahou,Cerveza,,3.3,l,8.90,2.697,L
