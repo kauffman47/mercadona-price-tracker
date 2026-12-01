@@ -7474,3 +7474,80 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-11-30T15:42:19.113627+00:00,svq1,9057,Preparado lácteo con cereales crecimiento Peques 3 Puleva,Alimentación infantil,,6.0,l,12.00,2.000,L
 2026-11-30T15:42:19.113627+00:00,svq1,9407,Leche de continuación en polvo 2 Nativa Nestlé,Alimentación infantil,Bote,0.8,kg,12.95,16.188,kg
 2026-11-30T15:42:19.113627+00:00,svq1,9826,Cerveza especial Mahou,Cerveza,,3.3,l,8.90,2.697,L
+2026-12-01T22:48:55.596463+00:00,svq1,10126,Fruta + leche tropical Bifrutas,Fruta variada,,1.2,l,2.65,2.209,L
+2026-12-01T22:48:55.596463+00:00,svq1,10362,Fruta + leche tropical Bifrutas,Fruta variada,,0.99,l,2.65,2.677,L
+2026-12-01T22:48:55.596463+00:00,svq1,16293,Compresa normal Evax Cottonlike sin alas,Higiene íntima,Paquete,1.0,ud,3.90,0.163,ud
+2026-12-01T22:48:55.596463+00:00,svq1,17038,Mayonesa Ybarra,"Mayonesa, ketchup y mostaza",Bote,0.5,l,2.25,4.500,L
+2026-12-01T22:48:55.596463+00:00,svq1,17542,Refresco Fanta naranja,Refresco de naranja y de limón,,4.0,l,3.40,0.850,L
+2026-12-01T22:48:55.596463+00:00,svq1,17611,Sardina sin limpiar,Pescado fresco,Bandeja,1.0,kg,6.00,6.000,kg
+2026-12-01T22:48:55.596463+00:00,svq1,17618,Maquinilla de afeitar recargable Gillette Labs Body + Intimate 2 hojas,Afeitado y cuidado para hombre,Caja,1.0,ud,16.90,16.900,ud
+2026-12-01T22:48:55.596463+00:00,svq1,17619,Recambios maquinilla de afeitar Gillette Labs Body + Intimate,Afeitado y cuidado para hombre,Caja,1.0,ud,15.35,5.117,ud
+2026-12-01T22:48:55.596463+00:00,svq1,18729,Tacos de pota al ajillo Hacendado,Atún y otras conservas de pescado,Pack-3,0.24,kg,3.05,18.828,kg
+2026-12-01T22:48:55.596463+00:00,svq1,18794,Detergente ropa Colonia Hipoalergénico Bosque Verde líquido,Detergente y suavizante ropa,Botella,3.0,l,3.50,0.059,lv
+2026-12-01T22:48:55.596463+00:00,svq1,20281,Tampones regular Tampax Pearl con aplicador,Higiene íntima,Caja,1.0,ud,4.40,0.184,ud
+2026-12-01T22:48:55.596463+00:00,svq1,20288,Tampones super Tampax Pearl con aplicador,Higiene íntima,Caja,1.0,ud,4.40,0.184,ud
+2026-12-01T22:48:55.596463+00:00,svq1,20290,Tampones super plus Tampax Pearl con aplicador,Higiene íntima,Caja,1.0,ud,4.40,0.184,ud
+2026-12-01T22:48:55.596463+00:00,svq1,21928,Cocktail frutos secos tostados con sal Hacendado,Frutos secos y fruta desecada,Paquete,0.2,kg,2.60,13.000,kg
+2026-12-01T22:48:55.596463+00:00,svq1,22081,Fumet caldo de pescado Hacendado,Sopa y caldo,Botella,0.95,kg,2.90,3.053,kg
+2026-12-01T22:48:55.596463+00:00,svq1,22112,Refresco lima limón 7 Up,Refresco de naranja y de limón,,2.97,l,4.95,1.667,L
+2026-12-01T22:48:55.596463+00:00,svq1,22783,Refresco cola Pepsi zero azúcar,Refresco de cola,,3.96,l,6.84,1.728,L
+2026-12-01T22:48:55.596463+00:00,svq1,23146,Chorizo sarta picante extra de León Hacendado,Embutido curado,Pieza,0.35,kg,4.00,11.429,kg
+2026-12-01T22:48:55.596463+00:00,svq1,26981,Boquerón sin limpiar,Pescado fresco,Bandeja,0.375,kg,2.25,6.000,kg
+2026-12-01T22:48:55.596463+00:00,svq1,26997,Refresco Coca-Cola zero azúcar zero cafeína,Refresco de cola,,3.96,l,11.64,2.940,L
+2026-12-01T22:48:55.596463+00:00,svq1,27103,Cerveza especial San Miguel,Cerveza,Lata,0.33,l,0.75,2.273,L
+2026-12-01T22:48:55.596463+00:00,svq1,27114,Cerveza Heineken,Cerveza,Pack-6,1.5,l,3.84,2.560,L
+2026-12-01T22:48:55.596463+00:00,svq1,27150,Cerveza reserva 1925 Alhambra,Cerveza,Pack-6,1.98,l,8.10,4.091,L
+2026-12-01T22:48:55.596463+00:00,svq1,27493,Refresco cola Pepsi,Refresco de cola,Lata,0.33,l,0.59,1.788,L
+2026-12-01T22:48:55.596463+00:00,svq1,27660,Refresco cola Pepsi,Refresco de cola,Pack-12,3.96,l,6.84,1.728,L
+2026-12-01T22:48:55.596463+00:00,svq1,27770,Refresco lima limón 7 Up,Refresco de naranja y de limón,Lata,0.33,l,0.59,1.788,L
+2026-12-01T22:48:55.596463+00:00,svq1,28268,Refresco cola Pepsi zero azúcar,Refresco de cola,Lata,0.33,l,0.59,1.788,L
+2026-12-01T22:48:55.596463+00:00,svq1,3026,Papaya,Fruta,Pieza,0.66,kg,3.23,4.900,kg
+2026-12-01T22:48:55.596463+00:00,svq1,3050,Mango,Fruta,Pieza,0.4,kg,1.16,2.900,kg
+2026-12-01T22:48:55.596463+00:00,svq1,3076,Piña,Fruta,Pieza,2.2,kg,4.18,1.900,kg
+2026-12-01T22:48:55.596463+00:00,svq1,31011,Huevos de codorniz,Huevos,Paquete,18.0,ud,1.75,1.167,dc
+2026-12-01T22:48:55.596463+00:00,svq1,3132,Plátano macho,Fruta,Pieza,0.28,kg,0.81,2.900,kg
+2026-12-01T22:48:55.596463+00:00,svq1,3170,Pera Ercolina,Fruta,Pieza,0.1,kg,0.29,2.900,kg
+2026-12-01T22:48:55.596463+00:00,svq1,3235,Naranja de mesa,Fruta,Pieza,0.32,kg,0.69,2.150,kg
+2026-12-01T22:48:55.596463+00:00,svq1,33555,Aperitivo de patata sabor original Pringles,Patatas fritas y snacks,Bote,0.165,kg,1.90,11.516,kg
+2026-12-01T22:48:55.596463+00:00,svq1,33556,Aperitivo de patata sabor crema agria y cebolla Pringles,Patatas fritas y snacks,Bote,0.165,kg,1.90,11.516,kg
+2026-12-01T22:48:55.596463+00:00,svq1,34606,Nuez natural Hacendado,Frutos secos y fruta desecada,Paquete,0.6,kg,3.50,5.834,kg
+2026-12-01T22:48:55.596463+00:00,svq1,3506,Melón piel de sapo,Fruta,Pieza,3.09,kg,6.80,2.200,kg
+2026-12-01T22:48:55.596463+00:00,svq1,3515,Medio melón piel de sapo,Fruta,1/2 Pieza,1.61,kg,4.19,2.600,kg
+2026-12-01T22:48:55.596463+00:00,svq1,35707,Cereales copos de trigo integral y arroz Special K Classic,Cereales,Caja,0.45,kg,2.40,5.334,kg
+2026-12-01T22:48:55.596463+00:00,svq1,3824,Banana,Fruta,Pieza,0.17,kg,0.26,1.550,kg
+2026-12-01T22:48:55.596463+00:00,svq1,3830,Aguacate,Fruta,Pieza,0.19,kg,1.06,5.600,kg
+2026-12-01T22:48:55.596463+00:00,svq1,3914,Kaki,Fruta,Pieza,0.29,kg,0.62,2.150,kg
+2026-12-01T22:48:55.596463+00:00,svq1,3915,Granada,Fruta,Pieza,0.51,kg,1.53,3.000,kg
+2026-12-01T22:48:55.596463+00:00,svq1,52645,Maquinilla de afeitar recargable Gillette Fusion Sport 5 hojas,Afeitado y cuidado para hombre,Caja,1.0,ud,9.00,9.000,ud
+2026-12-01T22:48:55.596463+00:00,svq1,52647,Maquinilla de afeitar recargable Gillette Mach Sport 3 hojas,Afeitado y cuidado para hombre,Caja,1.0,ud,9.30,9.300,ud
+2026-12-01T22:48:55.596463+00:00,svq1,52723,Cerveza Corona,Cerveza,Pack-6,1.98,l,7.50,3.788,L
+2026-12-01T22:48:55.596463+00:00,svq1,52724,Cerveza Corona,Cerveza,Botellín,0.33,l,1.42,4.304,L
+2026-12-01T22:48:55.596463+00:00,svq1,6040,Longaniza magro fresca,Embutido,Bandeja,0.535,kg,2.94,5.500,kg
+2026-12-01T22:48:55.596463+00:00,svq1,60874,Almeja Hacendado congelada,Marisco,Paquete,0.45,kg,1.75,3.889,kg
+2026-12-01T22:48:55.596463+00:00,svq1,62049,Porciones de bacalao sin piel MareDeus ultracongeladas,Pescado,Paquete,,kg,6.90,17.250,kg
+2026-12-01T22:48:55.596463+00:00,svq1,62162,Filetes de merluza Argentina sin piel Hacendado ultracongelados,Pescado,Paquete,,kg,4.70,7.834,kg
+2026-12-01T22:48:55.596463+00:00,svq1,66026,Cerveza especial San Miguel,Cerveza,Pack-12,3.96,l,9.00,2.273,L
+2026-12-01T22:48:55.596463+00:00,svq1,69173,Yuca,Verdura,Pieza,0.62,kg,2.05,3.300,kg
+2026-12-01T22:48:55.596463+00:00,svq1,69251,Col lombarda,Verdura,Pieza,0.97,kg,1.94,2.000,kg
+2026-12-01T22:48:55.596463+00:00,svq1,69310,Pimiento rojo,Verdura,Pieza,0.32,kg,0.93,2.900,kg
+2026-12-01T22:48:55.596463+00:00,svq1,69312,Pimiento verde,Verdura,Pieza,0.3,kg,0.84,2.800,kg
+2026-12-01T22:48:55.596463+00:00,svq1,69326,Berenjena,Verdura,Pieza,0.42,kg,0.92,2.200,kg
+2026-12-01T22:48:55.596463+00:00,svq1,69339,Calabacín blanco,Verdura,Pieza,0.36,kg,0.79,2.200,kg
+2026-12-01T22:48:55.596463+00:00,svq1,69443,Pimiento verde freír,Verdura,Pieza,0.08,kg,0.20,2.500,kg
+2026-12-01T22:48:55.596463+00:00,svq1,69444,Tomate rosa,Verdura,Pieza,0.54,kg,1.84,3.400,kg
+2026-12-01T22:48:55.596463+00:00,svq1,69469,Maíz dulce en mazorca cocido,Verdura,Paquete,0.45,kg,1.60,3.556,kg
+2026-12-01T22:48:55.596463+00:00,svq1,69487,Rama de Tomates,Verdura,Granel,0.61,kg,1.65,2.700,kg
+2026-12-01T22:48:55.596463+00:00,svq1,69584,Pepino,Verdura,Pieza,0.24,kg,0.44,1.850,kg
+2026-12-01T22:48:55.596463+00:00,svq1,69591,Endibias,Lechuga y ensalada preparada,,0.45,kg,2.05,4.556,kg
+2026-12-01T22:48:55.596463+00:00,svq1,69968,Tomate canario,Verdura,Pieza,0.14,kg,0.31,2.200,kg
+2026-12-01T22:48:55.596463+00:00,svq1,70745,Cerveza Heineken,Cerveza,Botellín,0.25,l,0.65,2.600,L
+2026-12-01T22:48:55.596463+00:00,svq1,73002,Maquinillas de afeitar desechables Gillette Sensor Comfort 3 hojas,Afeitado y cuidado para hombre,Paquete,1.0,ud,5.60,1.120,ud
+2026-12-01T22:48:55.596463+00:00,svq1,73006,Maquinillas de afeitar desechables Gillette Blue Plus 2 hojas,Afeitado y cuidado para hombre,Paquete,1.0,ud,3.00,0.500,ud
+2026-12-01T22:48:55.596463+00:00,svq1,7313,Caldo de pollo Hacendado,Sopa y caldo,Brik,1.0,l,0.70,0.700,L
+2026-12-01T22:48:55.596463+00:00,svq1,8177,Manzana roja dulce,Fruta,Pieza,0.2,kg,0.40,2.000,kg
+2026-12-01T22:48:55.596463+00:00,svq1,86352,Compresa normal Evax Cottonlike con alas,Higiene íntima,Paquete,1.0,ud,3.85,0.121,ud
+2026-12-01T22:48:55.596463+00:00,svq1,86353,Compresa super Evax Cottonlike con alas,Higiene íntima,Paquete,1.0,ud,3.85,0.161,ud
+2026-12-01T22:48:55.596463+00:00,svq1,86442,Cabecero de lomo Hacendado lonchas,Embutido curado,,0.15,kg,2.60,17.334,kg
+2026-12-01T22:48:55.596463+00:00,svq1,87916,Sardina sin limpiar,Pescado fresco,Bandeja,0.4,kg,2.40,6.000,kg
+2026-12-01T22:48:55.596463+00:00,svq1,87929,Boquerón limpio sin cabeza,Pescado fresco,Bandeja,0.3,kg,2.55,8.500,kg
+2026-12-01T22:48:55.596463+00:00,svq1,87930,Boquerón limpio sin espina,Pescado fresco,Bandeja,0.2,kg,3.30,16.500,kg
