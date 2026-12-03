@@ -7551,3 +7551,101 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-12-01T22:48:55.596463+00:00,svq1,87916,Sardina sin limpiar,Pescado fresco,Bandeja,0.4,kg,2.40,6.000,kg
 2026-12-01T22:48:55.596463+00:00,svq1,87929,Boquerón limpio sin cabeza,Pescado fresco,Bandeja,0.3,kg,2.55,8.500,kg
 2026-12-01T22:48:55.596463+00:00,svq1,87930,Boquerón limpio sin espina,Pescado fresco,Bandeja,0.2,kg,3.30,16.500,kg
+2026-12-03T03:58:11.453889+00:00,svq1,12196,Paleta sombras de ojos Deliplus 12 grises,Ojos,,0.004,kg,4.00,4.000,ud
+2026-12-03T03:58:11.453889+00:00,svq1,12764,Aceitunas verdes rellenas de anchoa Hacendado,Aceitunas y encurtidos,Bote,0.83,kg,3.25,9.286,kg
+2026-12-03T03:58:11.453889+00:00,svq1,12846,Queso lonchas sin lactosa de vaca Hacendado,"Queso lonchas, rallado y en porciones",Paquete,0.2,kg,2.45,12.250,kg
+2026-12-03T03:58:11.453889+00:00,svq1,12879,Tratamiento Matizador Antiamarillos Deliplus 0% amoníaco y ácido hialurónico,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,13598,Nata montada azucarada Hacendado,Mantequilla y margarina,Spray,0.25,kg,1.40,5.600,kg
+2026-12-03T03:58:11.453889+00:00,svq1,13868,Dentífrico Blanqueante Sensodyne,Higiene bucal,Tubo,0.075,l,3.95,5.267,100 ml
+2026-12-03T03:58:11.453889+00:00,svq1,13869,Dentífrico Repair & Protect Sensodyne,Higiene bucal,Tubo,0.075,l,4.95,6.600,100 ml
+2026-12-03T03:58:11.453889+00:00,svq1,13917,Postre de soja sabor lima limón Alpro,Postres de soja,Bote,0.4,kg,2.00,5.000,kg
+2026-12-03T03:58:11.453889+00:00,svq1,14352,Calendario de Adviento Navidad Hacendado con chocolatinas de chocolate con leche,Chocolate,,0.065,kg,1.40,21.539,kg
+2026-12-03T03:58:11.453889+00:00,svq1,15220,Piña en su jugo Hacendado rodajas,Conservas de verdura y frutas,Bote,0.822,kg,1.90,3.878,kg
+2026-12-03T03:58:11.453889+00:00,svq1,16387,Nachos Padrísimos Hacendado sabor guacamole,Patatas fritas y snacks,Paquete,0.15,kg,1.00,6.667,kg
+2026-12-03T03:58:11.453889+00:00,svq1,17611,Sardina sin limpiar,Pescado fresco,Bandeja,1.0,kg,5.00,5.000,kg
+2026-12-03T03:58:11.453889+00:00,svq1,17705,Barritas crujientes Crunchy Milk Hacendado con relleno de cereales y chocolate con leche,Chocolate,Paquete,0.092,kg,1.60,17.392,kg
+2026-12-03T03:58:11.453889+00:00,svq1,17721,Laca cabello ultra fuerte Pantene fijación 5,Fijación cabello,Spray,0.37,l,3.90,1.055,100 ml
+2026-12-03T03:58:11.453889+00:00,svq1,17724,Espuma cabello rizos definidos Pantene fijación 5,Fijación cabello,Bote,0.3,l,3.80,1.267,100 ml
+2026-12-03T03:58:11.453889+00:00,svq1,18383,Bicarbonato de sódio Hacendado,"Aceite, vinagre y sal",Bote,0.27,kg,1.10,4.075,kg
+2026-12-03T03:58:11.453889+00:00,svq1,18744,Berlina rellena de crema de turrón con cobertura glaseada y trozos de almendra,Bollería de horno,Pieza,0.095,kg,1.00,10.527,kg
+2026-12-03T03:58:11.453889+00:00,svq1,21509,"Cerveza 0,0% sin alcohol Falke",Cerveza sin alcohol,,1.5,l,2.40,1.600,L
+2026-12-03T03:58:11.453889+00:00,svq1,21510,"Cerveza 0,0% sin alcohol Falke",Cerveza sin alcohol,Botellín,0.25,l,0.40,1.600,L
+2026-12-03T03:58:11.453889+00:00,svq1,21545,Mascarilla Hydra revitaliza Pantene cabello muy seco,Acondicionador y mascarilla,Tarro,0.2,l,2.45,1.225,100 ml
+2026-12-03T03:58:11.453889+00:00,svq1,21736,"Cerveza 0,0% sin alcohol tostada Falke",Cerveza sin alcohol,,2.64,l,3.84,1.455,L
+2026-12-03T03:58:11.453889+00:00,svq1,21737,"Cerveza 0,0% sin alcohol tostada Falke",Cerveza sin alcohol,Lata,0.33,l,0.48,1.455,L
+2026-12-03T03:58:11.453889+00:00,svq1,21738,"Cerveza Radler Falke 0,0% sin alcohol",Cerveza,,2.64,l,3.76,1.425,L
+2026-12-03T03:58:11.453889+00:00,svq1,21739,"Cerveza Radler Falke 0,0% sin alcohol",Cerveza,Lata,0.33,l,0.47,1.425,L
+2026-12-03T03:58:11.453889+00:00,svq1,21744,Cerveza especial sin gluten Falke,Cerveza,,2.64,l,4.08,1.546,L
+2026-12-03T03:58:11.453889+00:00,svq1,21745,Cerveza especial sin gluten Falke,Cerveza,Lata,0.33,l,0.51,1.546,L
+2026-12-03T03:58:11.453889+00:00,svq1,21746,"Cerveza 0,0% sin alcohol Falke",Cerveza sin alcohol,,3.96,l,3.72,0.940,L
+2026-12-03T03:58:11.453889+00:00,svq1,21747,"Cerveza 0,0% sin alcohol Falke",Cerveza sin alcohol,Lata,0.33,l,0.31,0.940,L
+2026-12-03T03:58:11.453889+00:00,svq1,22693,Coloración permanente 0% amoníaco 5.1 castaño claro ceniza Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,22694,Coloración permanente 0% amoníaco 6.1 rubio oscuro ceniza Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,22695,Coloración permanente 0% amoníaco 7.1 rubio medio ceniza Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,22696,Coloración permanente 0% amoníaco 8.1 rubio claro ceniza Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,22697,Coloración permanente 0% amoníaco 9.1 rubio muy claro ceniza Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,23107,"Bebida 0,0% sin alcohol Tanqueray",Licores,Botella,0.7,l,12.50,17.858,L
+2026-12-03T03:58:11.453889+00:00,svq1,3076,Piña,Fruta,Pieza,2.24,kg,4.26,1.900,kg
+2026-12-03T03:58:11.453889+00:00,svq1,3210,Limón,Fruta,Pieza,0.23,kg,0.58,2.500,kg
+2026-12-03T03:58:11.453889+00:00,svq1,3235,Naranja de mesa,Fruta,Pieza,0.32,kg,0.62,1.950,kg
+2026-12-03T03:58:11.453889+00:00,svq1,3277,Naranjas,Fruta,Malla,3.0,kg,4.35,1.450,kg
+2026-12-03T03:58:11.453889+00:00,svq1,33641,Nachos tex-mex sabor queso Hacendado,Patatas fritas y snacks,Paquete,0.15,kg,1.00,6.667,kg
+2026-12-03T03:58:11.453889+00:00,svq1,3485,Naranjas,Fruta,Malla,5.0,kg,4.75,0.950,kg
+2026-12-03T03:58:11.453889+00:00,svq1,3506,Melón piel de sapo,Fruta,Pieza,3.03,kg,6.67,2.200,kg
+2026-12-03T03:58:11.453889+00:00,svq1,3515,Medio melón piel de sapo,Fruta,1/2 Pieza,1.63,kg,4.24,2.600,kg
+2026-12-03T03:58:11.453889+00:00,svq1,3715,Fresón,Fruta,Bandeja,0.5,kg,6.00,12.000,kg
+2026-12-03T03:58:11.453889+00:00,svq1,3819,Plátano de Canarias IGP,Fruta,Pieza,0.16,kg,0.47,2.950,kg
+2026-12-03T03:58:11.453889+00:00,svq1,3914,Kaki,Fruta,Pieza,0.28,kg,0.60,2.150,kg
+2026-12-03T03:58:11.453889+00:00,svq1,3915,Granada,Fruta,Pieza,0.5,kg,1.50,3.000,kg
+2026-12-03T03:58:11.453889+00:00,svq1,44365,"Mascarilla Silver Blond Deliplus cabello rubio, decolorado y grises,",Acondicionador y mascarilla,Bote,0.2,l,3.55,1.775,100 ml
+2026-12-03T03:58:11.453889+00:00,svq1,51072,Queso fresco mascarpone de vaca Hacendado,"Queso untable, fresco y especialidades",Tarrina,0.25,kg,2.55,10.200,kg
+2026-12-03T03:58:11.453889+00:00,svq1,52170,Foie gras entero de pato Hacendado,Paté y sobrasada,Paquete,0.1,kg,7.60,76.000,kg
+2026-12-03T03:58:11.453889+00:00,svq1,52171,Bloc foie gras de pato Hacendado,Paté y sobrasada,Paquete,0.1,kg,4.60,46.000,kg
+2026-12-03T03:58:11.453889+00:00,svq1,52513,Postre de soja sabor natural con coco Alpro,Postres de soja,Bote,0.4,kg,2.00,5.000,kg
+2026-12-03T03:58:11.453889+00:00,svq1,52564,Postre 3 chocolates Hacendado,Gelatina y otros postres,Pack-3,0.18,kg,2.85,15.834,kg
+2026-12-03T03:58:11.453889+00:00,svq1,60918,Melocotón en almíbar Hacendado,Conservas de verdura y frutas,Bote,0.84,kg,1.85,3.855,kg
+2026-12-03T03:58:11.453889+00:00,svq1,61371,Pimientos del piquillo rellenos de bacalao Hacendado ultracongelados,Fruta y verdura,Paquete,0.185,kg,2.40,12.973,kg
+2026-12-03T03:58:11.453889+00:00,svq1,61416,Patatas prefritas gajo Hacendado ultracongeladas,Fruta y verdura,Paquete,0.75,kg,1.60,2.134,kg
+2026-12-03T03:58:11.453889+00:00,svq1,63474,Masa fresca Hacendado hojaldre con mantequilla,Harina y preparado repostería,,0.52,kg,2.70,5.193,kg
+2026-12-03T03:58:11.453889+00:00,svq1,67701,"Mascarilla Ultra Platinum Deliplus cabello gris, rubio y decolorado",Acondicionador y mascarilla,Bote,0.2,l,3.55,1.775,100 ml
+2026-12-03T03:58:11.453889+00:00,svq1,68279,Postre chocolate caramelo Hacendado,Gelatina y otros postres,Pack-3,0.18,kg,2.85,15.834,kg
+2026-12-03T03:58:11.453889+00:00,svq1,69066,Patata,Verdura,Pieza,0.23,kg,0.44,1.900,kg
+2026-12-03T03:58:11.453889+00:00,svq1,69173,Yuca,Verdura,Pieza,0.68,kg,2.24,3.300,kg
+2026-12-03T03:58:11.453889+00:00,svq1,69220,Coliflor,Verdura,Pieza,1.05,kg,2.15,2.050,kg
+2026-12-03T03:58:11.453889+00:00,svq1,69251,Col lombarda,Verdura,Pieza,0.96,kg,1.92,2.000,kg
+2026-12-03T03:58:11.453889+00:00,svq1,69310,Pimiento rojo,Verdura,Pieza,0.33,kg,0.96,2.900,kg
+2026-12-03T03:58:11.453889+00:00,svq1,69326,Berenjena,Verdura,Pieza,0.41,kg,0.61,1.500,kg
+2026-12-03T03:58:11.453889+00:00,svq1,69338,Calabacín verde,Verdura,Pieza,0.4,kg,0.76,1.900,kg
+2026-12-03T03:58:11.453889+00:00,svq1,69339,Calabacín blanco,Verdura,Pieza,0.37,kg,0.81,2.200,kg
+2026-12-03T03:58:11.453889+00:00,svq1,69444,Tomate rosa,Verdura,Pieza,0.55,kg,1.87,3.400,kg
+2026-12-03T03:58:11.453889+00:00,svq1,69580,Brócoli,Verdura,Pieza,0.46,kg,1.24,2.700,kg
+2026-12-03T03:58:11.453889+00:00,svq1,69623,Alcachofa,Verdura,Pieza,0.15,kg,0.73,4.850,kg
+2026-12-03T03:58:11.453889+00:00,svq1,69912,Tomate pera,Verdura,Pieza,0.14,kg,0.31,2.200,kg
+2026-12-03T03:58:11.453889+00:00,svq1,69930,Tomates cherry pera kumato,Verdura,Bandeja,0.3,kg,1.00,3.334,kg
+2026-12-03T03:58:11.453889+00:00,svq1,69937,Tomate ensalada,Verdura,Pieza,0.19,kg,0.51,2.700,kg
+2026-12-03T03:58:11.453889+00:00,svq1,72000,Coloración permanente 0% amoníaco 7 rubio Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73014,Coloración permanente 0% amoníaco 3 castaño oscuro Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73252,Coloración permanente 0% amoníaco 1 negro Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73253,Coloración permanente 0% amoníaco 1.88 negro azulado intenso Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73255,Coloración permanente 4 castaño 0% amoníaco Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73256,Coloración permanente 0% amoníaco 4.15 chocolate helado Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73257,Coloración permanente 0% amoníaco 5 castaño claro Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73258,Coloración permanente 0% amoníaco 5.35 chocolate Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73259,Coloración permanente 0% amoníaco 5.69 violín Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73260,Coloración permanente 0% amoníaco 6.0 rubio oscuro luminoso Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73261,Coloración permanente 0% amoníaco 6.6 rubio oscuro rojizo Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73262,Coloración permanente 0% amoníaco 6.74 marrón cobrizo Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73264,Coloración permanente 0% amoníaco 7.0 rubio medio luminoso Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73265,Coloración permanente 0% amoníaco 7.13 rubio beige Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73266,Coloración permanente 0% amoníaco 7.44 rubio cobrizo Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73268,Coloración permanente 0% amoníaco 8.0 rubio claro luminoso Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73269,Coloración permanente 0% amoníaco 8.31 rubio miel Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73270,Coloración permanente 0% amoníaco 8.66 rojo rubí Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73272,Coloración permanente 0% amoníaco 9.0 rubio muy claro luminoso Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73273,Coloración permanente 0% amoníaco 10.0 rubio extra claro Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,73274,Coloración permanente 0% amoníaco 101 rubio platino ceniza Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,7879,Patatas fritas horno y air fryer Hacendado ultracongeladas,Fruta y verdura,Paquete,0.75,kg,1.80,2.400,kg
+2026-12-03T03:58:11.453889+00:00,svq1,8177,Manzana roja dulce,Fruta,Pieza,0.19,kg,0.38,2.000,kg
+2026-12-03T03:58:11.453889+00:00,svq1,8179,Postre de soja sabor arándanos Alpro,Postres de soja,Bote,0.4,kg,2.00,5.000,kg
+2026-12-03T03:58:11.453889+00:00,svq1,86414,Coloración permanente 0% amoníaco 6.34 caramelo miel Colorcor,Coloración cabello,Caja,1.0,ud,3.60,3.600,ud
+2026-12-03T03:58:11.453889+00:00,svq1,87916,Sardina sin limpiar,Pescado fresco,Bandeja,0.4,kg,2.00,5.000,kg
