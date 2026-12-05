@@ -7699,3 +7699,33 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-12-04T05:20:27.720846+00:00,svq1,87310,Lubina limpia,Pescado fresco,Bandeja,0.4,kg,5.00,12.500,kg
 2026-12-04T05:20:27.720846+00:00,svq1,87929,Boquerón limpio sin cabeza,Pescado fresco,Bandeja,0.3,kg,3.00,10.000,kg
 2026-12-04T05:20:27.720846+00:00,svq1,87930,Boquerón limpio sin espina,Pescado fresco,Bandeja,0.2,kg,3.60,18.000,kg
+2026-12-05T13:28:50.971511+00:00,svq1,10005,Chocolate líquido a la taza Hacendado,Cacao soluble y chocolate a la taza,Brik,1.0,l,2.25,2.250,L
+2026-12-05T13:28:50.971511+00:00,svq1,17952,Bebida cider con gas Ladrón de manzanas,Cerveza,,1.5,l,5.70,3.800,L
+2026-12-05T13:28:50.971511+00:00,svq1,17953,Bebida cider con gas Ladrón de manzanas,Cerveza,Botellín,0.25,l,0.99,3.960,L
+2026-12-05T13:28:50.971511+00:00,svq1,18334,Golosinas rellenas bolas de Navidad Trolli Jingle Balls,Golosinas,Paquete,0.15,kg,1.90,12.667,kg
+2026-12-05T13:28:50.971511+00:00,svq1,18747,Pepitos rellenos de crema con cobertura de cacao,Bollería de horno,Bandeja,0.235,kg,2.45,10.426,kg
+2026-12-05T13:28:50.971511+00:00,svq1,18894,"Shot cúrcuma, frutas, jengibre y pimienta negra Hacendado",Fruta variada,Botella,0.125,l,2.00,16.000,L
+2026-12-05T13:28:50.971511+00:00,svq1,22083,Maquinilla de afeitar recargable Deliplus Precision System 3 hojas,Afeitado y cuidado para hombre,Caja,1.0,ud,2.50,2.500,ud
+2026-12-05T13:28:50.971511+00:00,svq1,28401,Vermouth rojo Martini,Licores,Botella,1.0,l,9.50,9.500,L
+2026-12-05T13:28:50.971511+00:00,svq1,3050,Mango,Fruta,Pieza,0.39,kg,1.13,2.900,kg
+2026-12-05T13:28:50.971511+00:00,svq1,3210,Limón,Fruta,Pieza,0.24,kg,0.60,2.500,kg
+2026-12-05T13:28:50.971511+00:00,svq1,3235,Naranja de mesa,Fruta,Pieza,0.31,kg,0.60,1.950,kg
+2026-12-05T13:28:50.971511+00:00,svq1,3506,Melón piel de sapo,Fruta,Pieza,3.0,kg,6.60,2.200,kg
+2026-12-05T13:28:50.971511+00:00,svq1,3515,Medio melón piel de sapo,Fruta,1/2 Pieza,1.56,kg,4.06,2.600,kg
+2026-12-05T13:28:50.971511+00:00,svq1,39130,Zumo de piña y uva Hacendado,Melocotón y piña,,1.2,l,1.65,1.375,L
+2026-12-05T13:28:50.971511+00:00,svq1,3914,Kaki,Fruta,Pieza,0.28,kg,0.60,2.150,kg
+2026-12-05T13:28:50.971511+00:00,svq1,3915,Granada,Fruta,Pieza,0.48,kg,1.44,3.000,kg
+2026-12-05T13:28:50.971511+00:00,svq1,64126,Cubos de hielo Hacendado,Hielo,Paquete,2.0,kg,0.95,0.475,kg
+2026-12-05T13:28:50.971511+00:00,svq1,64133,Cubos de hielo Hacendado,Hielo,,10.0,kg,4.75,0.475,kg
+2026-12-05T13:28:50.971511+00:00,svq1,69173,Yuca,Verdura,Pieza,0.68,kg,2.24,3.300,kg
+2026-12-05T13:28:50.971511+00:00,svq1,69220,Coliflor,Verdura,Pieza,1.05,kg,2.15,2.050,kg
+2026-12-05T13:28:50.971511+00:00,svq1,69239,Batata,Verdura,Pieza,0.41,kg,1.05,2.550,kg
+2026-12-05T13:28:50.971511+00:00,svq1,69251,Col lombarda,Verdura,Pieza,0.99,kg,1.98,2.000,kg
+2026-12-05T13:28:50.971511+00:00,svq1,69326,Berenjena,Verdura,Pieza,0.41,kg,0.62,1.500,kg
+2026-12-05T13:28:50.971511+00:00,svq1,69338,Calabacín verde,Verdura,Pieza,0.41,kg,0.78,1.900,kg
+2026-12-05T13:28:50.971511+00:00,svq1,69444,Tomate rosa,Verdura,Pieza,0.57,kg,1.94,3.400,kg
+2026-12-05T13:28:50.971511+00:00,svq1,69487,Rama de Tomates,Verdura,Granel,0.67,kg,1.74,2.600,kg
+2026-12-05T13:28:50.971511+00:00,svq1,69584,Pepino,Verdura,Pieza,0.22,kg,0.41,1.850,kg
+2026-12-05T13:28:50.971511+00:00,svq1,69623,Alcachofa,Verdura,Pieza,0.23,kg,1.12,4.850,kg
+2026-12-05T13:28:50.971511+00:00,svq1,82906,Tortitas con canela Ines Rosales,Bollería envasada,Paquete,0.18,kg,1.80,10.000,kg
+2026-12-05T13:28:50.971511+00:00,svq1,82910,Cortadillo con cabello de Ángel Ines Rosales,Bollería envasada,Paquete,0.216,kg,1.95,9.028,kg
