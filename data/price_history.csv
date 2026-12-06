@@ -7729,3 +7729,15 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-12-05T13:28:50.971511+00:00,svq1,69623,Alcachofa,Verdura,Pieza,0.23,kg,1.12,4.850,kg
 2026-12-05T13:28:50.971511+00:00,svq1,82906,Tortitas con canela Ines Rosales,Bollería envasada,Paquete,0.18,kg,1.80,10.000,kg
 2026-12-05T13:28:50.971511+00:00,svq1,82910,Cortadillo con cabello de Ángel Ines Rosales,Bollería envasada,Paquete,0.216,kg,1.95,9.028,kg
+2026-12-06T13:41:04.086177+00:00,svq1,3021,Manzana Granny Smith,Fruta,Pieza,0.19,kg,0.48,2.500,kg
+2026-12-06T13:41:04.086177+00:00,svq1,3026,Papaya,Fruta,Pieza,0.64,kg,3.14,4.900,kg
+2026-12-06T13:41:04.086177+00:00,svq1,3028,Manzana Golden,Fruta,Pieza,0.2,kg,0.40,2.000,kg
+2026-12-06T13:41:04.086177+00:00,svq1,3235,Naranja de mesa,Fruta,Pieza,0.32,kg,0.62,1.950,kg
+2026-12-06T13:41:04.086177+00:00,svq1,3506,Melón piel de sapo,Fruta,Pieza,3.04,kg,6.69,2.200,kg
+2026-12-06T13:41:04.086177+00:00,svq1,3515,Medio melón piel de sapo,Fruta,1/2 Pieza,1.58,kg,4.11,2.600,kg
+2026-12-06T13:41:04.086177+00:00,svq1,3915,Granada,Fruta,Pieza,0.45,kg,1.35,3.000,kg
+2026-12-06T13:41:04.086177+00:00,svq1,69220,Coliflor,Verdura,Pieza,1.04,kg,2.13,2.050,kg
+2026-12-06T13:41:04.086177+00:00,svq1,69251,Col lombarda,Verdura,Pieza,0.98,kg,1.96,2.000,kg
+2026-12-06T13:41:04.086177+00:00,svq1,69326,Berenjena,Verdura,Pieza,0.4,kg,0.60,1.500,kg
+2026-12-06T13:41:04.086177+00:00,svq1,69623,Alcachofa,Verdura,Pieza,0.22,kg,1.07,4.850,kg
+2026-12-06T13:41:04.086177+00:00,svq1,69912,Tomate pera,Verdura,Pieza,0.14,kg,0.28,2.000,kg
