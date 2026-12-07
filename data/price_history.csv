@@ -7741,3 +7741,39 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-12-06T13:41:04.086177+00:00,svq1,69326,Berenjena,Verdura,Pieza,0.4,kg,0.60,1.500,kg
 2026-12-06T13:41:04.086177+00:00,svq1,69623,Alcachofa,Verdura,Pieza,0.22,kg,1.07,4.850,kg
 2026-12-06T13:41:04.086177+00:00,svq1,69912,Tomate pera,Verdura,Pieza,0.14,kg,0.28,2.000,kg
+2026-12-07T15:40:06.228595+00:00,svq1,10502,Leche semidesnatada Asturiana,Leche y bebidas vegetales,Botella,1.5,l,1.67,1.114,L
+2026-12-07T15:40:06.228595+00:00,svq1,10504,Leche entera Asturiana,Leche y bebidas vegetales,Pack-6,9.0,l,11.34,1.260,L
+2026-12-07T15:40:06.228595+00:00,svq1,10505,Leche semidesnatada Asturiana,Leche y bebidas vegetales,Pack-6,9.0,l,10.02,1.114,L
+2026-12-07T15:40:06.228595+00:00,svq1,10506,Leche entera Asturiana,Leche y bebidas vegetales,Botella,1.5,l,1.89,1.260,L
+2026-12-07T15:40:06.228595+00:00,svq1,11101,Café soluble descafeinado Nescafé classic,Café soluble y otras bebidas,Tarro,0.2,kg,6.95,34.750,kg
+2026-12-07T15:40:06.228595+00:00,svq1,11136,Café soluble natural Nescafé classic,Café soluble y otras bebidas,Tarro,0.2,kg,6.95,34.750,kg
+2026-12-07T15:40:06.228595+00:00,svq1,11785,Café en cápsula cortado Dolce Gusto,Café cápsula y monodosis,Caja,0.1008,kg,3.95,0.247,ud
+2026-12-07T15:40:06.228595+00:00,svq1,11801,Café con leche en cápsula Dolce Gusto,Café cápsula y monodosis,Caja,0.16,kg,3.95,0.247,ud
+2026-12-07T15:40:06.228595+00:00,svq1,11869,Café en cápsula descafeinado espresso intenso Dolce Gusto,Café cápsula y monodosis,Caja,0.0992,kg,3.95,0.247,ud
+2026-12-07T15:40:06.228595+00:00,svq1,11918,Café en cápsula ristretto napoli Dolce Gusto,Café cápsula y monodosis,Caja,0.128,kg,3.95,0.247,ud
+2026-12-07T15:40:06.228595+00:00,svq1,11931,Café en cápsula espresso intenso Dolce Gusto,Café cápsula y monodosis,Caja,0.112,kg,3.95,0.247,ud
+2026-12-07T15:40:06.228595+00:00,svq1,17572,Pan tostado fino con sésamo y sal marina Delicate Crisp Wasa,Pan tostado y rallado,Paquete,0.19,kg,1.80,9.474,kg
+2026-12-07T15:40:06.228595+00:00,svq1,17578,Salchichas cocidas cocktail Hacendado de cerdo,Bacón y salchichas,Paquete,0.2,kg,1.90,9.500,kg
+2026-12-07T15:40:06.228595+00:00,svq1,18243,Golosinas nubes bañadas al cacao Choc Mallows Hacendado,Golosinas,Paquete,0.08,kg,1.20,15.000,kg
+2026-12-07T15:40:06.228595+00:00,svq1,18497,Papilla 8 cereales con galleta María Nestlé +6 meses,Alimentación infantil,Caja,0.48,kg,5.25,10.938,kg
+2026-12-07T15:40:06.228595+00:00,svq1,18498,Papilla 8 cereales con miel Nestlé +6 meses,Alimentación infantil,Caja,0.48,kg,5.25,10.938,kg
+2026-12-07T15:40:06.228595+00:00,svq1,18871,Cerveza reserva Falke,Cerveza,,1.5,l,2.34,1.560,L
+2026-12-07T15:40:06.228595+00:00,svq1,18872,Cerveza reserva Falke,Cerveza,Botellín,0.25,l,0.39,1.560,L
+2026-12-07T15:40:06.228595+00:00,svq1,27204,Agua mineral grande Font Vella,Agua,Botella,1.5,l,0.77,0.514,L
+2026-12-07T15:40:06.228595+00:00,svq1,27216,Agua mineral grande Lanjarón,Agua,Botella,1.5,l,0.75,0.500,L
+2026-12-07T15:40:06.228595+00:00,svq1,27291,Agua mineral grande Lanjarón,Agua,,9.0,l,4.72,0.525,L
+2026-12-07T15:40:06.228595+00:00,svq1,27350,Agua mineral grande Font Vella,Agua,,9.0,l,4.44,0.494,L
+2026-12-07T15:40:06.228595+00:00,svq1,27479,Agua mineral grande Lanjarón,Agua,Garrafa,6.25,l,2.49,0.399,L
+2026-12-07T15:40:06.228595+00:00,svq1,2794,Filetes pechuga de pavo,Aves y pollo,Bandeja,0.59,kg,5.16,8.750,kg
+2026-12-07T15:40:06.228595+00:00,svq1,3236,Limones,Fruta,Malla,1.0,kg,1.90,1.900,kg
+2026-12-07T15:40:06.228595+00:00,svq1,3321,Uva roja sin semillas,Fruta,Bandeja,0.6,kg,3.36,5.600,kg
+2026-12-07T15:40:06.228595+00:00,svq1,35611,Gel de afeitar piel sensible Gillette con aloe vera,Afeitado y cuidado para hombre,Bote,0.2,l,2.35,1.175,100 ml
+2026-12-07T15:40:06.228595+00:00,svq1,3897,Lima,Fruta,Pieza,0.08,kg,0.38,4.800,kg
+2026-12-07T15:40:06.228595+00:00,svq1,51073,Queso untar original Philadelphia,"Queso untable, fresco y especialidades",Tarrina,0.27,kg,2.90,10.741,kg
+2026-12-07T15:40:06.228595+00:00,svq1,51079,Queso untar light Philadelphia,"Queso untable, fresco y especialidades",Tarrina,0.27,kg,2.90,10.741,kg
+2026-12-07T15:40:06.228595+00:00,svq1,69585,Maíz dulce en mazorca,Verdura,Bandeja,2.0,ud,2.90,1.450,ud
+2026-12-07T15:40:06.228595+00:00,svq1,73002,Maquinillas de afeitar desechables Gillette Sensor Comfort 3 hojas,Afeitado y cuidado para hombre,Paquete,1.0,ud,4.85,0.970,ud
+2026-12-07T15:40:06.228595+00:00,svq1,86503,Margarina Flora Original,Mantequilla y margarina,Tarrina,0.4,kg,2.69,6.725,kg
+2026-12-07T15:40:06.228595+00:00,svq1,86598,Lasaña de atún Hacendado ultracongelada,Arroz y pasta,Caja,0.6,kg,3.65,6.084,kg
+2026-12-07T15:40:06.228595+00:00,svq1,8920,Surtido bombones Caja Roja Nestlé,Chocolate,Caja,0.198,kg,5.25,26.516,kg
+2026-12-07T15:40:06.228595+00:00,svq1,9445,Barritas con proteínas sabor coco y chocolate Enervit Sport,Cereales,Caja,0.12,kg,3.60,30.000,kg
