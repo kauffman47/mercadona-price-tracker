@@ -7797,3 +7797,41 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-12-08T15:40:17.575033+00:00,svq1,69937,Tomate ensalada,Verdura,Pieza,0.19,kg,0.51,2.700,kg
 2026-12-08T15:40:17.575033+00:00,svq1,8175,Manzana roja acidulce,Fruta,Pieza,0.24,kg,0.58,2.400,kg
 2026-12-08T15:40:17.575033+00:00,svq1,8177,Manzana roja dulce,Fruta,Pieza,0.19,kg,0.38,2.000,kg
+2026-12-09T18:00:55.155148+00:00,svq1,18916,Pepinillos agridulces a rodajas Hacendado,Aceitunas y encurtidos,Tarro,0.42,kg,1.80,8.182,kg
+2026-12-09T18:00:55.155148+00:00,svq1,22349,Azúcar moreno de caña Hacendado,Azúcar y edulcorante,Paquete,1.0,kg,1.80,1.800,kg
+2026-12-09T18:00:55.155148+00:00,svq1,3021,Manzana Granny Smith,Fruta,Pieza,0.2,kg,0.50,2.500,kg
+2026-12-09T18:00:55.155148+00:00,svq1,3026,Papaya,Fruta,Pieza,0.55,kg,2.70,4.900,kg
+2026-12-09T18:00:55.155148+00:00,svq1,3050,Mango,Fruta,Pieza,0.4,kg,1.20,3.000,kg
+2026-12-09T18:00:55.155148+00:00,svq1,3076,Piña,Fruta,Pieza,2.18,kg,4.14,1.900,kg
+2026-12-09T18:00:55.155148+00:00,svq1,3119,Pera Conferencia,Fruta,Pieza,0.19,kg,0.45,2.350,kg
+2026-12-09T18:00:55.155148+00:00,svq1,3172,Pera Limonera,Fruta,Pieza,0.18,kg,0.50,2.800,kg
+2026-12-09T18:00:55.155148+00:00,svq1,3210,Limón,Fruta,Pieza,0.22,kg,0.55,2.500,kg
+2026-12-09T18:00:55.155148+00:00,svq1,3506,Melón piel de sapo,Fruta,Pieza,3.29,kg,7.24,2.200,kg
+2026-12-09T18:00:55.155148+00:00,svq1,3515,Medio melón piel de sapo,Fruta,1/2 Pieza,1.66,kg,4.32,2.600,kg
+2026-12-09T18:00:55.155148+00:00,svq1,3824,Banana,Fruta,Pieza,0.18,kg,0.28,1.550,kg
+2026-12-09T18:00:55.155148+00:00,svq1,3897,Lima,Fruta,Pieza,0.06,kg,0.29,4.800,kg
+2026-12-09T18:00:55.155148+00:00,svq1,39010,Zumo pura naranja Hacendado,Naranja,Brik,1.0,l,1.75,1.750,L
+2026-12-09T18:00:55.155148+00:00,svq1,3914,Kaki,Fruta,Pieza,0.27,kg,0.68,2.500,kg
+2026-12-09T18:00:55.155148+00:00,svq1,3915,Granada,Fruta,Pieza,0.46,kg,1.38,3.000,kg
+2026-12-09T18:00:55.155148+00:00,svq1,3928,Kakis,Fruta,,1.0,kg,2.50,2.500,kg
+2026-12-09T18:00:55.155148+00:00,svq1,60614,Aceitunas moradas rajadas aliñadas Olives García,Aceitunas y encurtidos,Bote,0.76,kg,3.90,9.286,kg
+2026-12-09T18:00:55.155148+00:00,svq1,63627,Pizza jamón y queso familiar Hacendado,Pizzas,,0.6,kg,3.25,5.417,kg
+2026-12-09T18:00:55.155148+00:00,svq1,63629,Pizza barbacoa familiar Hacendado,Pizzas,,0.6,kg,3.25,5.417,kg
+2026-12-09T18:00:55.155148+00:00,svq1,69220,Coliflor,Verdura,Pieza,1.01,kg,2.07,2.050,kg
+2026-12-09T18:00:55.155148+00:00,svq1,69239,Batata,Verdura,Pieza,0.42,kg,1.07,2.550,kg
+2026-12-09T18:00:55.155148+00:00,svq1,69251,Col lombarda,Verdura,Pieza,0.96,kg,1.92,2.000,kg
+2026-12-09T18:00:55.155148+00:00,svq1,69326,Berenjena,Verdura,Pieza,0.41,kg,0.62,1.500,kg
+2026-12-09T18:00:55.155148+00:00,svq1,69444,Tomate rosa,Verdura,Pieza,0.54,kg,1.84,3.400,kg
+2026-12-09T18:00:55.155148+00:00,svq1,69487,Rama de Tomates,Verdura,Granel,0.71,kg,1.85,2.600,kg
+2026-12-09T18:00:55.155148+00:00,svq1,69580,Brócoli,Verdura,Pieza,0.44,kg,1.19,2.700,kg
+2026-12-09T18:00:55.155148+00:00,svq1,69584,Pepino,Verdura,Pieza,0.23,kg,0.43,1.850,kg
+2026-12-09T18:00:55.155148+00:00,svq1,69912,Tomate pera,Verdura,Pieza,0.13,kg,0.26,2.000,kg
+2026-12-09T18:00:55.155148+00:00,svq1,69937,Tomate ensalada,Verdura,Pieza,0.2,kg,0.54,2.700,kg
+2026-12-09T18:00:55.155148+00:00,svq1,70711,Tarta helada sabor nata y chocolate Hacendado,Helados,Caja,1.0,l,1.80,1.800,L
+2026-12-09T18:00:55.155148+00:00,svq1,74817,Cuidado hidratante Hydra energetic L'Oréal men expert anti-fatiga 24h,Afeitado y cuidado para hombre,Bote,0.05,l,8.95,17.900,100 ml
+2026-12-09T18:00:55.155148+00:00,svq1,8175,Manzana roja acidulce,Fruta,Pieza,0.25,kg,0.60,2.400,kg
+2026-12-09T18:00:55.155148+00:00,svq1,8177,Manzana roja dulce,Fruta,Pieza,0.2,kg,0.40,2.000,kg
+2026-12-09T18:00:55.155148+00:00,svq1,8618,Fideos orientales Yatekomo sabor pollo Gallina Blanca,Pasta y fideos,Vaso,0.06,kg,1.65,27.500,kg
+2026-12-09T18:00:55.155148+00:00,svq1,86364,Azúcar blanco Azucarera,Azúcar y edulcorante,Paquete,1.0,kg,0.85,0.850,kg
+2026-12-09T18:00:55.155148+00:00,svq1,8645,Fideos orientales Yatekomo sabor pollo Gallina Blanca,Pasta y fideos,,0.18,kg,4.10,22.778,kg
+2026-12-09T18:00:55.155148+00:00,svq1,8966,Helado de vainilla Hacendado,Helados,Tarrina,1.0,l,2.05,2.050,L
