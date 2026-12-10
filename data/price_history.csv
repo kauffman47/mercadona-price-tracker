@@ -7835,3 +7835,42 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-12-09T18:00:55.155148+00:00,svq1,86364,Azúcar blanco Azucarera,Azúcar y edulcorante,Paquete,1.0,kg,0.85,0.850,kg
 2026-12-09T18:00:55.155148+00:00,svq1,8645,Fideos orientales Yatekomo sabor pollo Gallina Blanca,Pasta y fideos,,0.18,kg,4.10,22.778,kg
 2026-12-09T18:00:55.155148+00:00,svq1,8966,Helado de vainilla Hacendado,Helados,Tarrina,1.0,l,2.05,2.050,L
+2026-12-10T19:51:28.465440+00:00,svq1,12958,Vino tinto dulce de aguja frizzante Rosso Dolce Cueva peccato,Vino lambrusco y espumoso,Botella,0.75,l,2.60,3.467,L
+2026-12-10T19:51:28.465440+00:00,svq1,17476,Perfilador de ojos Eyeliner Multicromático Long Lasting Deliplus 02 verde,Ojos,,1.0,ud,4.00,4.000,ud
+2026-12-10T19:51:28.465440+00:00,svq1,17611,Sardina sin limpiar,Pescado fresco,Bandeja,1.0,kg,6.00,6.000,kg
+2026-12-10T19:51:28.465440+00:00,svq1,18284,Jabón de manos Vanilla Noir Deliplus,Gel y jabón de manos,Bote,0.3,l,1.90,0.634,100 ml
+2026-12-10T19:51:28.465440+00:00,svq1,18492,Perfilador de ojos Eyeliner Multicromático Long Lasting Deliplus 03 rojo,Ojos,,1.0,ud,4.00,4.000,ud
+2026-12-10T19:51:28.465440+00:00,svq1,18493,Perfilador de ojos Eyeliner Multicromático Long Lasting Deliplus 04 azul,Ojos,,1.0,ud,4.00,4.000,ud
+2026-12-10T19:51:28.465440+00:00,svq1,20930,Gel de baño Frutal Deliplus piel normal,Gel y jabón de manos,Botella,1.0,l,1.30,0.130,100 ml
+2026-12-10T19:51:28.465440+00:00,svq1,26981,Boquerón sin limpiar,Pescado fresco,Bandeja,0.375,kg,3.38,9.000,kg
+2026-12-10T19:51:28.465440+00:00,svq1,3026,Papaya,Fruta,Pieza,0.52,kg,2.55,4.900,kg
+2026-12-10T19:51:28.465440+00:00,svq1,3050,Mango,Fruta,Pieza,0.43,kg,1.29,3.000,kg
+2026-12-10T19:51:28.465440+00:00,svq1,3119,Pera Conferencia,Fruta,Pieza,0.18,kg,0.42,2.350,kg
+2026-12-10T19:51:28.465440+00:00,svq1,3132,Plátano macho,Fruta,Pieza,0.29,kg,0.84,2.900,kg
+2026-12-10T19:51:28.465440+00:00,svq1,3170,Pera Ercolina,Fruta,Pieza,0.09,kg,0.26,2.900,kg
+2026-12-10T19:51:28.465440+00:00,svq1,3210,Limón,Fruta,Pieza,0.2,kg,0.50,2.500,kg
+2026-12-10T19:51:28.465440+00:00,svq1,3506,Melón piel de sapo,Fruta,Pieza,3.39,kg,7.46,2.200,kg
+2026-12-10T19:51:28.465440+00:00,svq1,3819,Plátano de Canarias IGP,Fruta,Pieza,0.15,kg,0.44,2.950,kg
+2026-12-10T19:51:28.465440+00:00,svq1,3824,Banana,Fruta,Pieza,0.18,kg,0.20,1.100,kg
+2026-12-10T19:51:28.465440+00:00,svq1,3914,Kaki,Fruta,Pieza,0.26,kg,0.65,2.500,kg
+2026-12-10T19:51:28.465440+00:00,svq1,42371,Limpiamáquinas lavavajillas Finish líquido,Limpieza vajilla,Botella,0.25,l,2.95,11.800,L
+2026-12-10T19:51:28.465440+00:00,svq1,46699,Jabón de manos dermoprotector Deliplus,Gel y jabón de manos,Bote,0.5,l,0.90,0.180,100 ml
+2026-12-10T19:51:28.465440+00:00,svq1,51197,Queso feta mezcla Hacendado en dados,"Queso untable, fresco y especialidades",Tarrina,0.37,kg,2.50,16.667,kg
+2026-12-10T19:51:28.465440+00:00,svq1,69173,Yuca,Verdura,Pieza,0.67,kg,2.21,3.300,kg
+2026-12-10T19:51:28.465440+00:00,svq1,69220,Coliflor,Verdura,Pieza,1.0,kg,2.05,2.050,kg
+2026-12-10T19:51:28.465440+00:00,svq1,69251,Col lombarda,Verdura,Pieza,1.05,kg,2.10,2.000,kg
+2026-12-10T19:51:28.465440+00:00,svq1,69312,Pimiento verde,Verdura,Pieza,0.29,kg,0.81,2.800,kg
+2026-12-10T19:51:28.465440+00:00,svq1,69326,Berenjena,Verdura,Pieza,0.4,kg,0.60,1.500,kg
+2026-12-10T19:51:28.465440+00:00,svq1,69443,Pimiento verde freír,Verdura,Pieza,0.08,kg,0.20,2.500,kg
+2026-12-10T19:51:28.465440+00:00,svq1,69444,Tomate rosa,Verdura,Pieza,0.57,kg,1.94,3.400,kg
+2026-12-10T19:51:28.465440+00:00,svq1,69487,Rama de Tomates,Verdura,Granel,0.74,kg,1.92,2.600,kg
+2026-12-10T19:51:28.465440+00:00,svq1,69580,Brócoli,Verdura,Pieza,0.43,kg,1.16,2.700,kg
+2026-12-10T19:51:28.465440+00:00,svq1,69584,Pepino,Verdura,Pieza,0.21,kg,0.39,1.850,kg
+2026-12-10T19:51:28.465440+00:00,svq1,69656,Espárragos verdes finos,Verdura,Manojo,0.25,kg,4.55,18.200,kg
+2026-12-10T19:51:28.465440+00:00,svq1,69912,Tomate pera,Verdura,Pieza,0.14,kg,0.28,2.000,kg
+2026-12-10T19:51:28.465440+00:00,svq1,69937,Tomate ensalada,Verdura,Pieza,0.22,kg,0.59,2.700,kg
+2026-12-10T19:51:28.465440+00:00,svq1,70008,Esponja de calzado incoloro brillo y protección Yak,Utensilios de limpieza y calzado,,1.0,ud,1.95,1.950,ud
+2026-12-10T19:51:28.465440+00:00,svq1,8177,Manzana roja dulce,Fruta,Pieza,0.21,kg,0.42,2.000,kg
+2026-12-10T19:51:28.465440+00:00,svq1,87916,Sardina sin limpiar,Pescado fresco,Bandeja,0.4,kg,2.40,6.000,kg
+2026-12-10T19:51:28.465440+00:00,svq1,87929,Boquerón limpio sin cabeza,Pescado fresco,Bandeja,0.3,kg,3.90,13.000,kg
+2026-12-10T19:51:28.465440+00:00,svq1,87930,Boquerón limpio sin espina,Pescado fresco,Bandeja,0.2,kg,4.40,22.000,kg
