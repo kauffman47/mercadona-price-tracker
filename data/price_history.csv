@@ -7874,3 +7874,45 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-12-10T19:51:28.465440+00:00,svq1,87916,Sardina sin limpiar,Pescado fresco,Bandeja,0.4,kg,2.40,6.000,kg
 2026-12-10T19:51:28.465440+00:00,svq1,87929,Boquerón limpio sin cabeza,Pescado fresco,Bandeja,0.3,kg,3.90,13.000,kg
 2026-12-10T19:51:28.465440+00:00,svq1,87930,Boquerón limpio sin espina,Pescado fresco,Bandeja,0.2,kg,4.40,22.000,kg
+2026-12-11T21:01:40.673026+00:00,svq1,10198,Helado de nata Hacendado,Helados,Bote,0.5,l,2.50,5.000,L
+2026-12-11T21:01:40.673026+00:00,svq1,12157,Bombones Ferrero Rocher,Chocolate,Caja,0.2,kg,6.35,31.750,kg
+2026-12-11T21:01:40.673026+00:00,svq1,15977,"Comida perro con salmón fresco, frutas y verduras adulto Supreme Compy",Perro,Paquete,1.5,kg,5.50,3.667,kg
+2026-12-11T21:01:40.673026+00:00,svq1,15979,"Comida perro con pollo fresco, frutas y verduras adulto Supreme Compy",Perro,Saco,10.0,kg,23.50,2.350,kg
+2026-12-11T21:01:40.673026+00:00,svq1,17640,Pasta fusilloni vegetal Hacendado,Pasta y fideos,Paquete,0.5,kg,1.25,2.500,kg
+2026-12-11T21:01:40.673026+00:00,svq1,18674,Lomo de cebo 50% ibérico Altanera aliño extremeño,Embutido curado,Pieza,0.37,kg,17.57,47.500,kg
+2026-12-11T21:01:40.673026+00:00,svq1,23204,"Comida perro con pollo, arroz, frutas y verduras júnior Compy",Perro,Paquete,4.0,kg,6.40,1.600,kg
+2026-12-11T21:01:40.673026+00:00,svq1,23207,"Comida perro con pollo fresco, frutas y verduras júnior Supreme Compy",Perro,Paquete,1.5,kg,5.50,3.667,kg
+2026-12-11T21:01:40.673026+00:00,svq1,26981,Boquerón sin limpiar,Pescado fresco,Bandeja,0.375,kg,2.63,7.000,kg
+2026-12-11T21:01:40.673026+00:00,svq1,27761,Refresco limón Schweppes original,Refresco de naranja y de limón,Pack-8,2.64,l,5.20,1.970,L
+2026-12-11T21:01:40.673026+00:00,svq1,3021,Manzana Granny Smith,Fruta,Pieza,0.19,kg,0.48,2.500,kg
+2026-12-11T21:01:40.673026+00:00,svq1,3050,Mango,Fruta,Pieza,0.44,kg,1.32,3.000,kg
+2026-12-11T21:01:40.673026+00:00,svq1,3076,Piña,Fruta,Pieza,2.19,kg,4.16,1.900,kg
+2026-12-11T21:01:40.673026+00:00,svq1,3210,Limón,Fruta,Pieza,0.18,kg,0.45,2.500,kg
+2026-12-11T21:01:40.673026+00:00,svq1,3238,Mandarina,Fruta,Pieza,0.14,kg,0.30,2.150,kg
+2026-12-11T21:01:40.673026+00:00,svq1,3506,Melón piel de sapo,Fruta,Pieza,3.41,kg,6.65,1.950,kg
+2026-12-11T21:01:40.673026+00:00,svq1,3515,Medio melón piel de sapo,Fruta,1/2 Pieza,1.7,kg,4.00,2.350,kg
+2026-12-11T21:01:40.673026+00:00,svq1,3824,Banana,Fruta,Pieza,0.17,kg,0.19,1.100,kg
+2026-12-11T21:01:40.673026+00:00,svq1,3897,Lima,Fruta,Pieza,0.07,kg,0.34,4.800,kg
+2026-12-11T21:01:40.673026+00:00,svq1,52101,Comida perro adulto Compy original,Perro,Saco,18.0,kg,12.00,0.667,kg
+2026-12-11T21:01:40.673026+00:00,svq1,5501,Arándanos,Fruta,Vaso,0.225,kg,3.20,14.223,kg
+2026-12-11T21:01:40.673026+00:00,svq1,6305,Pajaritas vegetales Hacendado,Pasta y fideos,Paquete,0.5,kg,1.10,2.200,kg
+2026-12-11T21:01:40.673026+00:00,svq1,6371,Pasta trottole vegetales Hacendado,Pasta y fideos,Paquete,0.5,kg,1.25,2.500,kg
+2026-12-11T21:01:40.673026+00:00,svq1,69173,Yuca,Verdura,Pieza,0.66,kg,2.18,3.300,kg
+2026-12-11T21:01:40.673026+00:00,svq1,69239,Batata,Verdura,Pieza,0.43,kg,1.10,2.550,kg
+2026-12-11T21:01:40.673026+00:00,svq1,69251,Col lombarda,Verdura,Pieza,1.14,kg,2.28,2.000,kg
+2026-12-11T21:01:40.673026+00:00,svq1,69310,Pimiento rojo,Verdura,Pieza,0.33,kg,0.96,2.900,kg
+2026-12-11T21:01:40.673026+00:00,svq1,69326,Berenjena,Verdura,Pieza,0.39,kg,0.59,1.500,kg
+2026-12-11T21:01:40.673026+00:00,svq1,69338,Calabacín verde,Verdura,Pieza,0.42,kg,0.80,1.900,kg
+2026-12-11T21:01:40.673026+00:00,svq1,69339,Calabacín blanco,Verdura,Pieza,0.38,kg,0.84,2.200,kg
+2026-12-11T21:01:40.673026+00:00,svq1,69443,Pimiento verde freír,Verdura,Pieza,0.09,kg,0.23,2.500,kg
+2026-12-11T21:01:40.673026+00:00,svq1,69444,Tomate rosa,Verdura,Pieza,0.52,kg,1.77,3.400,kg
+2026-12-11T21:01:40.673026+00:00,svq1,69487,Rama de Tomates,Verdura,Granel,0.76,kg,1.98,2.600,kg
+2026-12-11T21:01:40.673026+00:00,svq1,69580,Brócoli,Verdura,Pieza,0.44,kg,1.19,2.700,kg
+2026-12-11T21:01:40.673026+00:00,svq1,69584,Pepino,Verdura,Pieza,0.22,kg,0.41,1.850,kg
+2026-12-11T21:01:40.673026+00:00,svq1,69623,Alcachofa,Verdura,Pieza,0.2,kg,0.97,4.850,kg
+2026-12-11T21:01:40.673026+00:00,svq1,69937,Tomate ensalada,Verdura,Pieza,0.21,kg,0.57,2.700,kg
+2026-12-11T21:01:40.673026+00:00,svq1,8177,Manzana roja dulce,Fruta,Pieza,0.22,kg,0.44,2.000,kg
+2026-12-11T21:01:40.673026+00:00,svq1,86117,Tónica original Schweppes,Tónica y bitter,Pack-6,1.2,l,5.52,4.600,L
+2026-12-11T21:01:40.673026+00:00,svq1,86118,Tónica original Schweppes,Tónica y bitter,Botellín,0.2,l,0.99,4.950,L
+2026-12-11T21:01:40.673026+00:00,svq1,87929,Boquerón limpio sin cabeza,Pescado fresco,Bandeja,0.3,kg,3.00,10.000,kg
+2026-12-11T21:01:40.673026+00:00,svq1,87930,Boquerón limpio sin espina,Pescado fresco,Bandeja,0.2,kg,3.60,18.000,kg
