@@ -8024,3 +8024,51 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-12-14T21:07:29.397471+00:00,svq1,8779,Refresco Fanta limón zero azúcares añadidos,Refresco de naranja y de limón,,2.64,l,6.56,2.485,L
 2026-12-14T21:07:29.397471+00:00,svq1,8980,Recambios cepillo dental eléctrico Oral-B Pro Precision Clean,Higiene bucal,Paquete,1.0,ud,13.50,3.375,ud
 2026-12-14T21:07:29.397471+00:00,svq1,9408,Leche de continuación en polvo 2 Nidina Nestlé,Alimentación infantil,Bote,0.8,kg,14.95,18.688,kg
+2026-12-16T00:30:46.849059+00:00,svq1,11620,"Cerveza sin gluten 0,0% sin alcohol tostada Mahou",Cerveza sin alcohol,,2.64,l,5.84,2.213,L
+2026-12-16T00:30:46.849059+00:00,svq1,12033,Cerveza especial Steinburg,Cerveza,,3.96,l,4.32,1.091,L
+2026-12-16T00:30:46.849059+00:00,svq1,12036,Cerveza especial Steinburg,Cerveza,Lata,0.33,l,0.36,1.091,L
+2026-12-16T00:30:46.849059+00:00,svq1,17607,Dentífrico Kids +6 años Deliplus sabor cereza,Higiene bucal,Tubo,0.075,l,1.00,1.334,100 ml
+2026-12-16T00:30:46.849059+00:00,svq1,18496,Set de ojos Smokey Deliplus,Ojos,Caja,1.0,ud,7.00,7.000,ud
+2026-12-16T00:30:46.849059+00:00,svq1,21369,Postre de soja sabor mango Alpro sin azúcares añadidos,Postres de soja,Bote,0.4,kg,2.70,6.750,kg
+2026-12-16T00:30:46.849059+00:00,svq1,22981,Postre de coco natural Alpro sin azúcares añadidos,Postres de soja,Bote,0.35,kg,2.70,7.715,kg
+2026-12-16T00:30:46.849059+00:00,svq1,23674,Dentífrico infantil +6 años Deliplus menta suave,Higiene bucal,Tubo,0.075,l,1.00,1.334,100 ml
+2026-12-16T00:30:46.849059+00:00,svq1,27074,Cerveza Victoria Málaga,Cerveza,Lata,0.33,l,0.76,2.304,L
+2026-12-16T00:30:46.849059+00:00,svq1,27100,Cerveza Heineken,Cerveza,Lata,0.33,l,0.74,2.243,L
+2026-12-16T00:30:46.849059+00:00,svq1,27291,Agua mineral grande Lanjarón,Agua,,9.0,l,4.32,0.480,L
+2026-12-16T00:30:46.849059+00:00,svq1,27679,Cerveza Heineken,Cerveza,Pack-8,2.64,l,5.68,2.152,L
+2026-12-16T00:30:46.849059+00:00,svq1,28506,Licor crema Puente Pazos,Licores,Botella,0.7,l,5.90,8.429,L
+2026-12-16T00:30:46.849059+00:00,svq1,28571,Licor crema Royal Swan,Licores,Botella,0.7,l,5.45,7.786,L
+2026-12-16T00:30:46.849059+00:00,svq1,29368,Cerveza Pilsen Cruzcampo,Cerveza,Pack-12,3.0,l,5.40,1.800,L
+2026-12-16T00:30:46.849059+00:00,svq1,29411,Cerveza Pilsen Cruzcampo,Cerveza,Botellín,0.25,l,0.55,2.200,L
+2026-12-16T00:30:46.849059+00:00,svq1,29612,Bebida isotónica limón Aquarius zero azúcar,Isotónico y energético,Botella,1.5,l,2.20,1.467,L
+2026-12-16T00:30:46.849059+00:00,svq1,3050,Mango,Fruta,Pieza,0.49,kg,1.47,3.000,kg
+2026-12-16T00:30:46.849059+00:00,svq1,3119,Pera Conferencia,Fruta,Pieza,0.18,kg,0.42,2.350,kg
+2026-12-16T00:30:46.849059+00:00,svq1,3132,Plátano macho,Fruta,Pieza,0.3,kg,0.87,2.900,kg
+2026-12-16T00:30:46.849059+00:00,svq1,3235,Naranja de mesa,Fruta,Pieza,0.3,kg,0.59,1.950,kg
+2026-12-16T00:30:46.849059+00:00,svq1,3238,Mandarina,Fruta,Pieza,0.14,kg,0.30,2.150,kg
+2026-12-16T00:30:46.849059+00:00,svq1,3506,Melón piel de sapo,Fruta,Pieza,3.51,kg,6.84,1.950,kg
+2026-12-16T00:30:46.849059+00:00,svq1,3515,Medio melón piel de sapo,Fruta,1/2 Pieza,1.69,kg,3.97,2.350,kg
+2026-12-16T00:30:46.849059+00:00,svq1,35707,Cereales copos de trigo integral y arroz Special K Classic,Cereales,Caja,0.45,kg,3.25,7.223,kg
+2026-12-16T00:30:46.849059+00:00,svq1,35894,Recipiente hermético de plástico rectangular 1L Bosque Verde,Menaje y conservación de alimentos,,1.0,ud,3.00,3.000,ud
+2026-12-16T00:30:46.849059+00:00,svq1,3914,Kaki,Fruta,Pieza,0.27,kg,0.68,2.500,kg
+2026-12-16T00:30:46.849059+00:00,svq1,46997,Dentífrico infantil + 2 años Deliplus,Higiene bucal,Tubo,0.075,l,1.00,1.334,100 ml
+2026-12-16T00:30:46.849059+00:00,svq1,52524,Enjuague bucal Blanqueador Bicarbonato Deliplus zero alcohol,Higiene bucal,Botella,0.5,l,1.50,0.300,100 ml
+2026-12-16T00:30:46.849059+00:00,svq1,60517,Recipiente hermético de plástico rectangular 3L Bosque Verde,Menaje y conservación de alimentos,,1.0,ud,4.70,4.700,ud
+2026-12-16T00:30:46.849059+00:00,svq1,66358,Cerveza Victoria Málaga,Cerveza,,3.96,l,8.88,2.243,L
+2026-12-16T00:30:46.849059+00:00,svq1,66462,Cerveza Clásica Steinburg,Cerveza,Pack-12,3.96,l,3.72,0.940,L
+2026-12-16T00:30:46.849059+00:00,svq1,66463,Cerveza Clásica Steinburg,Cerveza,Lata,0.33,l,0.31,0.940,L
+2026-12-16T00:30:46.849059+00:00,svq1,66587,Cerveza especial Estrella Galicia,Cerveza,Pack-12,3.0,l,7.32,2.440,L
+2026-12-16T00:30:46.849059+00:00,svq1,66770,Cerveza Shandy Steinburg sabor limón,Cerveza,,3.96,l,4.44,1.122,L
+2026-12-16T00:30:46.849059+00:00,svq1,66771,Cerveza Shandy Steinburg sabor limón,Cerveza,Lata,0.33,l,0.37,1.122,L
+2026-12-16T00:30:46.849059+00:00,svq1,67041,Cerveza Pilsen Cruzcampo,Cerveza,Pack-6,6.0,l,8.10,1.350,L
+2026-12-16T00:30:46.849059+00:00,svq1,67042,Cerveza Pilsen Cruzcampo,Cerveza,Botella,1.0,l,1.35,1.350,L
+2026-12-16T00:30:46.849059+00:00,svq1,69251,Col lombarda,Verdura,Pieza,1.08,kg,2.16,2.000,kg
+2026-12-16T00:30:46.849059+00:00,svq1,69312,Pimiento verde,Verdura,Pieza,0.33,kg,0.92,2.800,kg
+2026-12-16T00:30:46.849059+00:00,svq1,69338,Calabacín verde,Verdura,Pieza,0.42,kg,0.80,1.900,kg
+2026-12-16T00:30:46.849059+00:00,svq1,69487,Rama de Tomates,Verdura,Granel,0.81,kg,2.11,2.600,kg
+2026-12-16T00:30:46.849059+00:00,svq1,69623,Alcachofa,Verdura,Pieza,0.19,kg,0.92,4.850,kg
+2026-12-16T00:30:46.849059+00:00,svq1,69930,Tomates cherry pera kumato,Verdura,Bandeja,0.3,kg,1.70,5.667,kg
+2026-12-16T00:30:46.849059+00:00,svq1,80782,Ensaladilla Delicias del mar Hacendado,Platos preparados fríos,Tarrina,0.25,kg,1.60,6.400,kg
+2026-12-16T00:30:46.849059+00:00,svq1,80784,Ensaladilla rusa Hacendado,Platos preparados fríos,Tarrina,0.25,kg,1.60,6.400,kg
+2026-12-16T00:30:46.849059+00:00,svq1,80795,Ensaladilla rusa Hacendado,Platos preparados fríos,Tarrina,0.5,kg,2.80,5.600,kg
+2026-12-16T00:30:46.849059+00:00,svq1,8175,Manzana roja acidulce,Fruta,Pieza,0.25,kg,0.60,2.400,kg
