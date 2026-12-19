@@ -8185,3 +8185,52 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-12-18T10:39:12.628505+00:00,svq1,86351,Vasos decoración Navidad Bosque Verde reutilizables,Menaje y conservación de alimentos,Paquete,10.0,ud,2.25,0.225,ud
 2026-12-18T10:39:12.628505+00:00,svq1,87929,Boquerón limpio sin cabeza,Pescado fresco,Bandeja,0.3,kg,3.45,11.500,kg
 2026-12-18T10:39:12.628505+00:00,svq1,87930,Boquerón limpio sin espina,Pescado fresco,Bandeja,0.2,kg,4.00,20.000,kg
+2026-12-19T10:08:58.867799+00:00,svq1,10005,Chocolate líquido a la taza Hacendado,Cacao soluble y chocolate a la taza,Brik,1.0,l,1.95,1.950,L
+2026-12-19T10:08:58.867799+00:00,svq1,11609,Cacao en polvo a la taza Hacendado,Cacao soluble y chocolate a la taza,Paquete,0.4,kg,1.65,4.125,kg
+2026-12-19T10:08:58.867799+00:00,svq1,18752,Hojaldrada de crema La Muralla,Bollería envasada,,0.045,kg,0.22,4.900,kg
+2026-12-19T10:08:58.867799+00:00,svq1,2120,Medio cochinillo congelado,Carne congelada,Pieza,3.4,kg,37.06,10.900,kg
+2026-12-19T10:08:58.867799+00:00,svq1,26981,Boquerón sin limpiar,Pescado fresco,Bandeja,0.375,kg,2.63,7.000,kg
+2026-12-19T10:08:58.867799+00:00,svq1,28775,Ginebra London Dry Gin Tanqueray,Licores,Botella,0.7,l,12.95,18.500,L
+2026-12-19T10:08:58.867799+00:00,svq1,28801,Sidra extra El Gaitero,Sidra y cava,Botella,0.75,l,3.55,4.734,L
+2026-12-19T10:08:58.867799+00:00,svq1,3026,Papaya,Fruta,Pieza,0.54,kg,2.65,4.900,kg
+2026-12-19T10:08:58.867799+00:00,svq1,3050,Mango,Fruta,Pieza,0.48,kg,1.44,3.000,kg
+2026-12-19T10:08:58.867799+00:00,svq1,3076,Piña,Fruta,Pieza,2.1,kg,3.36,1.600,kg
+2026-12-19T10:08:58.867799+00:00,svq1,3132,Plátano macho,Fruta,Pieza,0.29,kg,0.84,2.900,kg
+2026-12-19T10:08:58.867799+00:00,svq1,3238,Mandarina,Fruta,Pieza,0.13,kg,0.28,2.150,kg
+2026-12-19T10:08:58.867799+00:00,svq1,3506,Melón piel de sapo,Fruta,Pieza,3.21,kg,6.26,1.950,kg
+2026-12-19T10:08:58.867799+00:00,svq1,3515,Medio melón piel de sapo,Fruta,1/2 Pieza,1.76,kg,4.14,2.350,kg
+2026-12-19T10:08:58.867799+00:00,svq1,36014,Turrón blando de almendras Hacendado,Turrones,Tableta,0.25,kg,2.40,9.600,kg
+2026-12-19T10:08:58.867799+00:00,svq1,36017,Turrón duro de almendras Hacendado,Turrones,Tableta,0.25,kg,2.40,9.600,kg
+2026-12-19T10:08:58.867799+00:00,svq1,3914,Kaki,Fruta,Pieza,0.3,kg,0.75,2.500,kg
+2026-12-19T10:08:58.867799+00:00,svq1,3915,Granada,Fruta,Pieza,0.33,kg,0.99,3.000,kg
+2026-12-19T10:08:58.867799+00:00,svq1,4348,"Rellenito de cerdo con huevo, queso y bacon",Cerdo,Pieza,0.9,kg,9.27,10.300,kg
+2026-12-19T10:08:58.867799+00:00,svq1,69173,Yuca,Verdura,Pieza,0.78,kg,2.57,3.300,kg
+2026-12-19T10:08:58.867799+00:00,svq1,69220,Coliflor,Verdura,Pieza,1.05,kg,2.15,2.050,kg
+2026-12-19T10:08:58.867799+00:00,svq1,69251,Col lombarda,Verdura,Pieza,1.03,kg,2.06,2.000,kg
+2026-12-19T10:08:58.867799+00:00,svq1,69312,Pimiento verde,Verdura,Pieza,0.33,kg,0.92,2.800,kg
+2026-12-19T10:08:58.867799+00:00,svq1,69326,Berenjena,Verdura,Pieza,0.37,kg,0.81,2.200,kg
+2026-12-19T10:08:58.867799+00:00,svq1,69338,Calabacín verde,Verdura,Pieza,0.39,kg,0.74,1.900,kg
+2026-12-19T10:08:58.867799+00:00,svq1,69443,Pimiento verde freír,Verdura,Pieza,0.07,kg,0.18,2.500,kg
+2026-12-19T10:08:58.867799+00:00,svq1,69444,Tomate rosa,Verdura,Pieza,0.53,kg,1.80,3.400,kg
+2026-12-19T10:08:58.867799+00:00,svq1,69487,Rama de Tomates,Verdura,Granel,0.79,kg,2.05,2.600,kg
+2026-12-19T10:08:58.867799+00:00,svq1,69580,Brócoli,Verdura,Pieza,0.49,kg,1.32,2.700,kg
+2026-12-19T10:08:58.867799+00:00,svq1,69912,Tomate pera,Verdura,Pieza,0.15,kg,0.30,2.000,kg
+2026-12-19T10:08:58.867799+00:00,svq1,69937,Tomate ensalada,Verdura,Pieza,0.24,kg,0.65,2.700,kg
+2026-12-19T10:08:58.867799+00:00,svq1,69968,Tomate canario,Verdura,Pieza,0.16,kg,0.35,2.200,kg
+2026-12-19T10:08:58.867799+00:00,svq1,71314,Borrador mágico Bosque Verde,"Estropajo, bayeta y guantes",Paquete,1.0,ud,1.40,0.467,ud
+2026-12-19T10:08:58.867799+00:00,svq1,8177,Manzana roja dulce,Fruta,Pieza,0.22,kg,0.44,2.000,kg
+2026-12-19T10:08:58.867799+00:00,svq1,85701,Mantecado casero La Muralla,Bollería envasada,,0.055,kg,0.27,4.900,kg
+2026-12-19T10:08:58.867799+00:00,svq1,85702,Mantecado de aceite de oliva La Muralla,Bollería envasada,,0.043,kg,0.21,4.900,kg
+2026-12-19T10:08:58.867799+00:00,svq1,85705,Mantecado de coco La Muralla,Bollería envasada,,0.045,kg,0.22,4.900,kg
+2026-12-19T10:08:58.867799+00:00,svq1,85708,Polvorón de almendra La Muralla,Bollería envasada,,0.045,kg,0.22,4.900,kg
+2026-12-19T10:08:58.867799+00:00,svq1,85709,Mantecado de cacao La Muralla,Bollería envasada,,0.045,kg,0.22,4.900,kg
+2026-12-19T10:08:58.867799+00:00,svq1,85713,Hojaldrada La Muralla,Bollería envasada,,0.032,kg,0.16,4.900,kg
+2026-12-19T10:08:58.867799+00:00,svq1,85715,Hojaldrada al chocolate La Muralla,Bollería envasada,,0.06,kg,0.29,4.900,kg
+2026-12-19T10:08:58.867799+00:00,svq1,85716,Alfajor de almendra La Muralla,Bollería envasada,,0.034,kg,0.17,4.900,kg
+2026-12-19T10:08:58.867799+00:00,svq1,85717,Rosco de vino y almendra La Muralla,Bollería envasada,,0.035,kg,0.17,4.900,kg
+2026-12-19T10:08:58.867799+00:00,svq1,85725,Mantecado de limón La Muralla,Bollería envasada,,0.045,kg,0.22,4.900,kg
+2026-12-19T10:08:58.867799+00:00,svq1,85745,Cortadillo de cabello de Ángel La Muralla,Bollería envasada,,0.057,kg,0.28,4.900,kg
+2026-12-19T10:08:58.867799+00:00,svq1,85780,Mantecado de limón sin azúcar añadido La Muralla,Bollería envasada,,0.045,kg,0.22,4.900,kg
+2026-12-19T10:08:58.867799+00:00,svq1,85845,Mantecado de cacao sin gluten La Muralla,Bollería envasada,,0.04,kg,0.20,4.900,kg
+2026-12-19T10:08:58.867799+00:00,svq1,87929,Boquerón limpio sin cabeza,Pescado fresco,Bandeja,0.3,kg,3.00,10.000,kg
+2026-12-19T10:08:58.867799+00:00,svq1,87930,Boquerón limpio sin espina,Pescado fresco,Bandeja,0.2,kg,3.60,18.000,kg
