@@ -8260,3 +8260,40 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-12-20T10:15:39.027857+00:00,svq1,69623,Alcachofa,Verdura,Pieza,0.19,kg,0.92,4.850,kg
 2026-12-20T10:15:39.027857+00:00,svq1,69937,Tomate ensalada,Verdura,Pieza,0.22,kg,0.59,2.700,kg
 2026-12-20T10:15:39.027857+00:00,svq1,8175,Manzana roja acidulce,Fruta,Pieza,0.23,kg,0.55,2.400,kg
+2026-12-21T11:59:18.184589+00:00,svq1,10502,Leche semidesnatada Asturiana,Leche y bebidas vegetales,Botella,1.5,l,1.79,1.194,L
+2026-12-21T11:59:18.184589+00:00,svq1,10504,Leche entera Asturiana,Leche y bebidas vegetales,Pack-6,9.0,l,11.82,1.314,L
+2026-12-21T11:59:18.184589+00:00,svq1,10505,Leche semidesnatada Asturiana,Leche y bebidas vegetales,Pack-6,9.0,l,10.74,1.194,L
+2026-12-21T11:59:18.184589+00:00,svq1,10506,Leche entera Asturiana,Leche y bebidas vegetales,Botella,1.5,l,1.97,1.314,L
+2026-12-21T11:59:18.184589+00:00,svq1,11101,Café soluble descafeinado Nescafé classic,Café soluble y otras bebidas,Tarro,0.2,kg,7.95,39.750,kg
+2026-12-21T11:59:18.184589+00:00,svq1,11136,Café soluble natural Nescafé classic,Café soluble y otras bebidas,Tarro,0.2,kg,7.95,39.750,kg
+2026-12-21T11:59:18.184589+00:00,svq1,11715,Café molido Colombia Hacendado,Café molido y en grano,Paquete,0.25,kg,3.50,14.000,kg
+2026-12-21T11:59:18.184589+00:00,svq1,16263,Perlas Sol Deliplus,Fitoterapia,Caja,0.0183,kg,4.00,0.134,ud
+2026-12-21T11:59:18.184589+00:00,svq1,16461,Tónica original Schweppes,Tónica y bitter,Botella,1.0,l,1.99,1.990,L
+2026-12-21T11:59:18.184589+00:00,svq1,18183,Lote hombre Faris Aqua Royale,Perfume y colonia,Caja,1.0,ud,6.00,6.000,ud
+2026-12-21T11:59:18.184589+00:00,svq1,18235,Cacao soluble instantáneo Nesquik,Cacao soluble y chocolate a la taza,Paquete,0.9,kg,5.75,6.389,kg
+2026-12-21T11:59:18.184589+00:00,svq1,18246,Detergente ropa Pure Bosque Verde en gel concentrado,Detergente y suavizante ropa,Botella,0.9,l,3.90,0.130,lv
+2026-12-21T11:59:18.184589+00:00,svq1,18257,Eau de parfum hombre Noite My Soul,Perfume y colonia,Frasco,0.1,l,9.00,9.000,100 ml
+2026-12-21T11:59:18.184589+00:00,svq1,18793,Detergente ropa Frescura Bosque Verde líquido,Detergente y suavizante ropa,Botella,3.0,l,3.60,0.060,lv
+2026-12-21T11:59:18.184589+00:00,svq1,19846,Cacao soluble ColaCao original,Cacao soluble y chocolate a la taza,Caja,2.2,kg,17.00,7.728,kg
+2026-12-21T11:59:18.184589+00:00,svq1,21985,Cacao soluble instantáneo Nesquik,Cacao soluble y chocolate a la taza,Caja,2.5,kg,16.15,6.460,kg
+2026-12-21T11:59:18.184589+00:00,svq1,23628,Guantes de látex Bosque Verde talla pequeña,"Estropajo, bayeta y guantes",Paquete,1.0,ud,0.70,0.350,ud
+2026-12-21T11:59:18.184589+00:00,svq1,23629,Guantes de látex Bosque Verde talla mediana,"Estropajo, bayeta y guantes",Paquete,1.0,ud,0.70,0.350,ud
+2026-12-21T11:59:18.184589+00:00,svq1,23630,Guantes de látex Bosque Verde talla grande,"Estropajo, bayeta y guantes",Paquete,1.0,ud,0.70,0.350,ud
+2026-12-21T11:59:18.184589+00:00,svq1,24062,Eau de parfum hombre Virent My Soul,Perfume y colonia,Frasco,0.1,l,9.00,9.000,100 ml
+2026-12-21T11:59:18.184589+00:00,svq1,24063,Eau de parfum mujer Rubis My Soul,Perfume y colonia,Frasco,0.1,l,9.00,9.000,100 ml
+2026-12-21T11:59:18.184589+00:00,svq1,24547,Bebida energética Red Bull,Isotónico y energético,,2.0,l,8.00,4.000,L
+2026-12-21T11:59:18.184589+00:00,svq1,3824,Banana,Fruta,Pieza,0.17,kg,0.26,1.550,kg
+2026-12-21T11:59:18.184589+00:00,svq1,51073,Queso untar original Philadelphia,"Queso untable, fresco y especialidades",Tarrina,0.27,kg,1.95,7.223,kg
+2026-12-21T11:59:18.184589+00:00,svq1,51079,Queso untar light Philadelphia,"Queso untable, fresco y especialidades",Tarrina,0.27,kg,1.95,7.223,kg
+2026-12-21T11:59:18.184589+00:00,svq1,63440,Masa para empanadillas y postres Buitoni,Harina y preparado repostería,Paquete,0.16,kg,1.05,6.563,kg
+2026-12-21T11:59:18.184589+00:00,svq1,66332,Frizzante blanco verdejo DulZ.Ze,Vino lambrusco y espumoso,Botella,0.75,l,2.50,3.334,L
+2026-12-21T11:59:18.184589+00:00,svq1,66431,Vino tinto roble Noniná,Vino tinto,Botella,0.75,l,2.70,3.600,L
+2026-12-21T11:59:18.184589+00:00,svq1,66903,Manzanilla MuyFina Barbadillo DO Sanlúcar de Barrameda,Vino blanco,Botella,0.75,l,4.60,6.134,L
+2026-12-21T11:59:18.184589+00:00,svq1,67089,Cerveza Pilsen Cruzcampo,Cerveza,,5.94,l,9.90,1.667,L
+2026-12-21T11:59:18.184589+00:00,svq1,69139,Cebollas tiernas,Verdura,Manojo,1.0,ud,1.50,0.500,ud
+2026-12-21T11:59:18.184589+00:00,svq1,69581,Cogollos de lechuga,Lechuga y ensalada preparada,,3.0,ud,1.00,0.334,ud
+2026-12-21T11:59:18.184589+00:00,svq1,69976,Tomates negros,Verdura,,1.13,kg,2.49,2.200,kg
+2026-12-21T11:59:18.184589+00:00,svq1,8177,Manzana roja dulce,Fruta,Pieza,0.22,kg,0.55,2.500,kg
+2026-12-21T11:59:18.184589+00:00,svq1,8280,Manzanas rojas dulces,Fruta,,1.5,kg,3.15,2.100,kg
+2026-12-21T11:59:18.184589+00:00,svq1,87811,Levadura fresca Levital,Harina y preparado repostería,Paquete,0.05,kg,0.40,8.000,kg
+2026-12-21T11:59:18.184589+00:00,svq1,9938,Eau de parfum mujer Rouge My Soul,Perfume y colonia,Frasco,0.1,l,10.00,10.000,100 ml
