@@ -8365,3 +8365,32 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-12-23T11:38:07.490303+00:00,svq1,8175,Manzana roja acidulce,Fruta,Pieza,0.25,kg,0.60,2.400,kg
 2026-12-23T11:38:07.490303+00:00,svq1,82902,Mini volovanes Confiletas,Pan tostado y rallado,Paquete,0.06,kg,1.55,25.834,kg
 2026-12-23T11:38:07.490303+00:00,svq1,82907,Mini tartaletas Confiletas,Pan tostado y rallado,Paquete,0.112,kg,1.55,13.840,kg
+2026-12-24T11:40:58.165912+00:00,svq1,2120,Medio cochinillo congelado,Carne congelada,Pieza,3.4,kg,45.90,13.500,kg
+2026-12-24T11:40:58.165912+00:00,svq1,26734,Coquina precocida descongelada,Marisco,Bandeja,0.225,kg,4.90,21.778,kg
+2026-12-24T11:40:58.165912+00:00,svq1,3021,Manzana Granny Smith,Fruta,Pieza,0.21,kg,0.53,2.500,kg
+2026-12-24T11:40:58.165912+00:00,svq1,3076,Piña,Fruta,Pieza,2.0,kg,3.20,1.600,kg
+2026-12-24T11:40:58.165912+00:00,svq1,3210,Limón,Fruta,Pieza,0.19,kg,0.48,2.500,kg
+2026-12-24T11:40:58.165912+00:00,svq1,3506,Melón piel de sapo,Fruta,Pieza,3.25,kg,6.34,1.950,kg
+2026-12-24T11:40:58.165912+00:00,svq1,35839,Salsa Original Ligeresa,"Mayonesa, ketchup y mostaza",Tarro,0.425,l,2.50,5.883,L
+2026-12-24T11:40:58.165912+00:00,svq1,35840,Mayonesa Hellmann's,"Mayonesa, ketchup y mostaza",Tarro,0.45,l,2.95,6.556,L
+2026-12-24T11:40:58.165912+00:00,svq1,35926,Colgador WC Power Activ Pino Bref,Limpieza baño y WC,Paquete,0.1,kg,2.95,29.500,kg
+2026-12-24T11:40:58.165912+00:00,svq1,35964,Desodorante original Dove antitranspirante,Desodorante,Spray,0.2,l,3.75,1.875,100 ml
+2026-12-24T11:40:58.165912+00:00,svq1,35965,Desodorante roll-on original Dove antitranspirante,Desodorante,,0.05,l,2.65,5.300,100 ml
+2026-12-24T11:40:58.165912+00:00,svq1,3897,Lima,Fruta,Pieza,0.07,kg,0.34,4.800,kg
+2026-12-24T11:40:58.165912+00:00,svq1,3914,Kaki,Fruta,Pieza,0.28,kg,0.70,2.500,kg
+2026-12-24T11:40:58.165912+00:00,svq1,44398,Desodorante invisible black + white Rexona antimanchas,Desodorante,Spray,0.2,l,2.90,1.450,100 ml
+2026-12-24T11:40:58.165912+00:00,svq1,44399,Desodorante cobalt dry Rexona Men antitranspirante,Desodorante,Spray,0.2,l,2.90,1.450,100 ml
+2026-12-24T11:40:58.165912+00:00,svq1,44400,Desodorante invisible ice fresh Rexona Men antitranspirante y antimanchas,Desodorante,Spray,0.2,l,2.90,1.450,100 ml
+2026-12-24T11:40:58.165912+00:00,svq1,69173,Yuca,Verdura,Pieza,0.6,kg,1.98,3.300,kg
+2026-12-24T11:40:58.165912+00:00,svq1,69220,Coliflor,Verdura,Pieza,1.07,kg,2.19,2.050,kg
+2026-12-24T11:40:58.165912+00:00,svq1,69251,Col lombarda,Verdura,Pieza,1.02,kg,2.04,2.000,kg
+2026-12-24T11:40:58.165912+00:00,svq1,69310,Pimiento rojo,Verdura,Pieza,0.33,kg,0.96,2.900,kg
+2026-12-24T11:40:58.165912+00:00,svq1,69312,Pimiento verde,Verdura,Pieza,0.31,kg,0.87,2.800,kg
+2026-12-24T11:40:58.165912+00:00,svq1,69326,Berenjena,Verdura,Pieza,0.36,kg,0.79,2.200,kg
+2026-12-24T11:40:58.165912+00:00,svq1,69338,Calabacín verde,Verdura,Pieza,0.37,kg,0.70,1.900,kg
+2026-12-24T11:40:58.165912+00:00,svq1,69444,Tomate rosa,Verdura,Pieza,0.49,kg,1.67,3.400,kg
+2026-12-24T11:40:58.165912+00:00,svq1,69487,Rama de Tomates,Verdura,Granel,0.79,kg,2.05,2.600,kg
+2026-12-24T11:40:58.165912+00:00,svq1,69580,Brócoli,Verdura,Pieza,0.51,kg,1.38,2.700,kg
+2026-12-24T11:40:58.165912+00:00,svq1,69584,Pepino,Verdura,Pieza,0.23,kg,0.43,1.850,kg
+2026-12-24T11:40:58.165912+00:00,svq1,8177,Manzana roja dulce,Fruta,Pieza,0.25,kg,0.63,2.500,kg
+2026-12-24T11:40:58.165912+00:00,svq1,87700,Tronco de Navidad de trufa congelado,Tartas y churros,,0.52,kg,6.70,12.885,kg
