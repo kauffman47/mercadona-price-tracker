@@ -8412,3 +8412,26 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-12-25T11:38:45.872932+00:00,svq1,69580,Brócoli,Verdura,Pieza,0.49,kg,1.32,2.700,kg
 2026-12-25T11:38:45.872932+00:00,svq1,69584,Pepino,Verdura,Pieza,0.22,kg,0.41,1.850,kg
 2026-12-25T11:38:45.872932+00:00,svq1,69937,Tomate ensalada,Verdura,Pieza,0.21,kg,0.57,2.700,kg
+2026-12-26T11:05:07.543376+00:00,svq1,15984,Mousse de carne gato adulto Delikuit,Gato,Tarrina,0.34,kg,1.95,5.736,kg
+2026-12-26T11:05:07.543376+00:00,svq1,15985,Mousse de pescado gato adulto Delikuit,Gato,Tarrina,0.34,kg,1.95,5.736,kg
+2026-12-26T11:05:07.543376+00:00,svq1,16057,Surtido mini tortillas de patata Listo para Comer,Listo para Comer,,0.75,kg,15.00,15.000,ud
+2026-12-26T11:05:07.543376+00:00,svq1,19086,Agua mineral con gas pequeña Vichy Catalan,Agua,,3.0,l,8.34,2.780,L
+2026-12-26T11:05:07.543376+00:00,svq1,19087,Agua mineral con gas pequeña Vichy Catalan,Agua,Botella,0.5,l,1.39,2.780,L
+2026-12-26T11:05:07.543376+00:00,svq1,21927,Torreznillos Hacendado cortezas de cerdo fritas ahumadas,Patatas fritas y snacks,Paquete,0.1,kg,1.40,14.000,kg
+2026-12-26T11:05:07.543376+00:00,svq1,28604,Whisky escocés Ballantine's,Licores,Botella,0.7,l,12.50,17.858,L
+2026-12-26T11:05:07.543376+00:00,svq1,28775,Ginebra London Dry Gin Tanqueray,Licores,Botella,0.7,l,13.50,19.286,L
+2026-12-26T11:05:07.543376+00:00,svq1,3050,Mango,Fruta,Pieza,0.47,kg,1.41,3.000,kg
+2026-12-26T11:05:07.543376+00:00,svq1,3119,Pera Conferencia,Fruta,Pieza,0.18,kg,0.42,2.350,kg
+2026-12-26T11:05:07.543376+00:00,svq1,3132,Plátano macho,Fruta,Pieza,0.3,kg,0.87,2.900,kg
+2026-12-26T11:05:07.543376+00:00,svq1,3235,Naranja de mesa,Fruta,Pieza,0.29,kg,0.57,1.950,kg
+2026-12-26T11:05:07.543376+00:00,svq1,3322,Uva blanca sin semillas Nochevieja reloj,Fruta,Bandeja,1.0,ud,1.30,1.300,ud
+2026-12-26T11:05:07.543376+00:00,svq1,3506,Melón piel de sapo,Fruta,Pieza,3.39,kg,6.61,1.950,kg
+2026-12-26T11:05:07.543376+00:00,svq1,3515,Medio melón piel de sapo,Fruta,1/2 Pieza,1.64,kg,3.85,2.350,kg
+2026-12-26T11:05:07.543376+00:00,svq1,69066,Patata,Verdura,Pieza,0.19,kg,0.36,1.900,kg
+2026-12-26T11:05:07.543376+00:00,svq1,69338,Calabacín verde,Verdura,Pieza,0.36,kg,0.68,1.900,kg
+2026-12-26T11:05:07.543376+00:00,svq1,69444,Tomate rosa,Verdura,Pieza,0.49,kg,1.67,3.400,kg
+2026-12-26T11:05:07.543376+00:00,svq1,69580,Brócoli,Verdura,Pieza,0.46,kg,1.24,2.700,kg
+2026-12-26T11:05:07.543376+00:00,svq1,69584,Pepino,Verdura,Pieza,0.23,kg,0.43,1.850,kg
+2026-12-26T11:05:07.543376+00:00,svq1,8177,Manzana roja dulce,Fruta,Pieza,0.26,kg,0.65,2.500,kg
+2026-12-26T11:05:07.543376+00:00,svq1,86351,Vasos decoración Navidad Bosque Verde reutilizables,Menaje y conservación de alimentos,Paquete,10.0,ud,1.80,0.180,ud
+2026-12-26T11:05:07.543376+00:00,svq1,87102,Huevo hilado,Huevos,Paquete,0.1,kg,2.90,29.000,kg
