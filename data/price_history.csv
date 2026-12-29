@@ -8484,3 +8484,37 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-12-28T13:21:06.044153+00:00,svq1,8280,Manzanas rojas dulces,Fruta,,1.5,kg,3.30,2.200,kg
 2026-12-28T13:21:06.044153+00:00,svq1,84663,Caracola con pasas,Bollería de horno,Pieza,0.103,kg,1.10,10.680,kg
 2026-12-28T13:21:06.044153+00:00,svq1,86503,Margarina Flora Original,Mantequilla y margarina,Tarrina,0.4,kg,3.19,7.975,kg
+2026-12-29T12:46:12.625840+00:00,svq1,15848,Turrón duro de almendras Hacendado 0% azúcares añadidos,Turrones,Tableta,0.2,kg,2.60,13.000,kg
+2026-12-29T12:46:12.625840+00:00,svq1,15895,Perlas faciales Q10 Khanya concentrado reafirmante antiarrugas,Cuidado e higiene facial,Paquete,1.0,ud,1.75,0.250,ud
+2026-12-29T12:46:12.625840+00:00,svq1,16461,Tónica original Schweppes,Tónica y bitter,Botella,1.0,l,1.99,1.990,L
+2026-12-29T12:46:12.625840+00:00,svq1,2120,Medio cochinillo congelado,Carne congelada,Pieza,3.4,kg,45.90,13.500,kg
+2026-12-29T12:46:12.625840+00:00,svq1,23575,Almendra natural Hacendado sin piel,Frutos secos y fruta desecada,Paquete,0.2,kg,2.90,14.500,kg
+2026-12-29T12:46:12.625840+00:00,svq1,29017,Preparado para repostería con impulsor incorporado Hacendado,Harina y preparado repostería,Paquete,1.0,kg,1.05,1.050,kg
+2026-12-29T12:46:12.625840+00:00,svq1,29019,Harina de fuerza Hacendado,Harina y preparado repostería,Paquete,1.0,kg,1.00,1.000,kg
+2026-12-29T12:46:12.625840+00:00,svq1,29100,Harina de trigo Hacendado,Harina y preparado repostería,Paquete,1.0,kg,0.75,0.750,kg
+2026-12-29T12:46:12.625840+00:00,svq1,29134,Harina integral de trigo Hacendado,Harina y preparado repostería,Paquete,1.0,kg,0.95,0.950,kg
+2026-12-29T12:46:12.625840+00:00,svq1,29180,Harina semolosa de trigo Hacendado especial para fritos,Harina y preparado repostería,Paquete,1.0,kg,1.25,1.250,kg
+2026-12-29T12:46:12.625840+00:00,svq1,3026,Papaya,Fruta,Pieza,0.56,kg,2.74,4.900,kg
+2026-12-29T12:46:12.625840+00:00,svq1,3050,Mango,Fruta,Pieza,0.48,kg,1.44,3.000,kg
+2026-12-29T12:46:12.625840+00:00,svq1,3076,Piña,Fruta,Pieza,2.01,kg,3.22,1.600,kg
+2026-12-29T12:46:12.625840+00:00,svq1,3119,Pera Conferencia,Fruta,Pieza,0.19,kg,0.45,2.350,kg
+2026-12-29T12:46:12.625840+00:00,svq1,3235,Naranja de mesa,Fruta,Pieza,0.31,kg,0.60,1.950,kg
+2026-12-29T12:46:12.625840+00:00,svq1,34208,Cebolla frita crujiente Hacendado,Especias,Bote,0.15,kg,1.20,8.000,kg
+2026-12-29T12:46:12.625840+00:00,svq1,3506,Melón piel de sapo,Fruta,Pieza,3.41,kg,6.65,1.950,kg
+2026-12-29T12:46:12.625840+00:00,svq1,3515,Medio melón piel de sapo,Fruta,1/2 Pieza,1.67,kg,3.92,2.350,kg
+2026-12-29T12:46:12.625840+00:00,svq1,36333,Turrón de yema tostada Hacendado,Turrones,Tableta,0.25,kg,2.00,8.000,kg
+2026-12-29T12:46:12.625840+00:00,svq1,3897,Lima,Fruta,Pieza,0.07,kg,0.34,4.800,kg
+2026-12-29T12:46:12.625840+00:00,svq1,47994,Hoja de laurel Hacendado,Especias,Paquete,0.012,kg,0.90,7.500,100 g
+2026-12-29T12:46:12.625840+00:00,svq1,69066,Patata,Verdura,Pieza,0.19,kg,0.36,1.900,kg
+2026-12-29T12:46:12.625840+00:00,svq1,69173,Yuca,Verdura,Pieza,0.7,kg,2.31,3.300,kg
+2026-12-29T12:46:12.625840+00:00,svq1,69251,Col lombarda,Verdura,Pieza,1.01,kg,2.02,2.000,kg
+2026-12-29T12:46:12.625840+00:00,svq1,69312,Pimiento verde,Verdura,Pieza,0.32,kg,0.90,2.800,kg
+2026-12-29T12:46:12.625840+00:00,svq1,69326,Berenjena,Verdura,Pieza,0.37,kg,0.81,2.200,kg
+2026-12-29T12:46:12.625840+00:00,svq1,69338,Calabacín verde,Verdura,Pieza,0.37,kg,0.70,1.900,kg
+2026-12-29T12:46:12.625840+00:00,svq1,69339,Calabacín blanco,Verdura,Pieza,0.38,kg,0.84,2.200,kg
+2026-12-29T12:46:12.625840+00:00,svq1,69444,Tomate rosa,Verdura,Pieza,0.49,kg,1.22,2.500,kg
+2026-12-29T12:46:12.625840+00:00,svq1,69487,Rama de Tomates,Verdura,Granel,0.78,kg,2.03,2.600,kg
+2026-12-29T12:46:12.625840+00:00,svq1,69580,Brócoli,Verdura,Pieza,0.46,kg,1.24,2.700,kg
+2026-12-29T12:46:12.625840+00:00,svq1,69584,Pepino,Verdura,Pieza,0.24,kg,0.44,1.850,kg
+2026-12-29T12:46:12.625840+00:00,svq1,69623,Alcachofa,Verdura,Pieza,0.2,kg,0.89,4.450,kg
+2026-12-29T12:46:12.625840+00:00,svq1,69968,Tomate canario,Verdura,Pieza,0.15,kg,0.33,2.200,kg
