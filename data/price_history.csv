@@ -8518,3 +8518,29 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-12-29T12:46:12.625840+00:00,svq1,69584,Pepino,Verdura,Pieza,0.24,kg,0.44,1.850,kg
 2026-12-29T12:46:12.625840+00:00,svq1,69623,Alcachofa,Verdura,Pieza,0.2,kg,0.89,4.450,kg
 2026-12-29T12:46:12.625840+00:00,svq1,69968,Tomate canario,Verdura,Pieza,0.15,kg,0.33,2.200,kg
+2026-12-30T11:59:46.398311+00:00,svq1,11855,Café molido descafeinado natural Saimaza,Café molido y en grano,Paquete,0.25,kg,4.40,17.600,kg
+2026-12-30T11:59:46.398311+00:00,svq1,3026,Papaya,Fruta,Pieza,0.57,kg,2.79,4.900,kg
+2026-12-30T11:59:46.398311+00:00,svq1,3028,Manzana Golden,Fruta,Pieza,0.21,kg,0.42,2.000,kg
+2026-12-30T11:59:46.398311+00:00,svq1,3050,Mango,Fruta,Pieza,0.41,kg,1.23,3.000,kg
+2026-12-30T11:59:46.398311+00:00,svq1,3076,Piña,Fruta,Pieza,1.97,kg,3.15,1.600,kg
+2026-12-30T11:59:46.398311+00:00,svq1,3119,Pera Conferencia,Fruta,Pieza,0.2,kg,0.47,2.350,kg
+2026-12-30T11:59:46.398311+00:00,svq1,3210,Limón,Fruta,Pieza,0.17,kg,0.39,2.300,kg
+2026-12-30T11:59:46.398311+00:00,svq1,3235,Naranja de mesa,Fruta,Pieza,0.33,kg,0.64,1.950,kg
+2026-12-30T11:59:46.398311+00:00,svq1,3313,Uva blanca sin semillas,Fruta,Bandeja,0.6,kg,2.25,3.750,kg
+2026-12-30T11:59:46.398311+00:00,svq1,3506,Melón piel de sapo,Fruta,Pieza,3.39,kg,6.61,1.950,kg
+2026-12-30T11:59:46.398311+00:00,svq1,3830,Aguacate,Fruta,Pieza,0.23,kg,1.29,5.600,kg
+2026-12-30T11:59:46.398311+00:00,svq1,52800,Champú Color Vive Elvive cabello teñido o con mechas,Champú,Bote,0.3,l,3.65,1.217,100 ml
+2026-12-30T11:59:46.398311+00:00,svq1,69173,Yuca,Verdura,Pieza,0.72,kg,2.38,3.300,kg
+2026-12-30T11:59:46.398311+00:00,svq1,69220,Coliflor,Verdura,Pieza,1.06,kg,2.17,2.050,kg
+2026-12-30T11:59:46.398311+00:00,svq1,69239,Batata,Verdura,Pieza,0.38,kg,0.97,2.550,kg
+2026-12-30T11:59:46.398311+00:00,svq1,69251,Col lombarda,Verdura,Pieza,0.96,kg,1.92,2.000,kg
+2026-12-30T11:59:46.398311+00:00,svq1,69310,Pimiento rojo,Verdura,Pieza,0.34,kg,0.99,2.900,kg
+2026-12-30T11:59:46.398311+00:00,svq1,69312,Pimiento verde,Verdura,Pieza,0.3,kg,0.84,2.800,kg
+2026-12-30T11:59:46.398311+00:00,svq1,69326,Berenjena,Verdura,Pieza,0.39,kg,0.86,2.200,kg
+2026-12-30T11:59:46.398311+00:00,svq1,69338,Calabacín verde,Verdura,Pieza,0.38,kg,0.72,1.900,kg
+2026-12-30T11:59:46.398311+00:00,svq1,69443,Pimiento verde freír,Verdura,Pieza,0.08,kg,0.20,2.500,kg
+2026-12-30T11:59:46.398311+00:00,svq1,69444,Tomate rosa,Verdura,Pieza,0.53,kg,1.33,2.500,kg
+2026-12-30T11:59:46.398311+00:00,svq1,69487,Rama de Tomates,Verdura,Granel,0.88,kg,2.29,2.600,kg
+2026-12-30T11:59:46.398311+00:00,svq1,69580,Brócoli,Verdura,Pieza,0.45,kg,1.22,2.700,kg
+2026-12-30T11:59:46.398311+00:00,svq1,69912,Tomate pera,Verdura,Pieza,0.14,kg,0.28,2.000,kg
+2026-12-30T11:59:46.398311+00:00,svq1,8175,Manzana roja acidulce,Fruta,Pieza,0.26,kg,0.62,2.400,kg
