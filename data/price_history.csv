@@ -8544,3 +8544,38 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2026-12-30T11:59:46.398311+00:00,svq1,69580,Brócoli,Verdura,Pieza,0.45,kg,1.22,2.700,kg
 2026-12-30T11:59:46.398311+00:00,svq1,69912,Tomate pera,Verdura,Pieza,0.14,kg,0.28,2.000,kg
 2026-12-30T11:59:46.398311+00:00,svq1,8175,Manzana roja acidulce,Fruta,Pieza,0.26,kg,0.62,2.400,kg
+2026-12-31T12:28:47.889722+00:00,svq1,17721,Laca cabello ultra fuerte Pantene fijación 5,Fijación cabello,Spray,0.37,l,5.10,1.379,100 ml
+2026-12-31T12:28:47.889722+00:00,svq1,17724,Espuma cabello rizos definidos Pantene fijación 5,Fijación cabello,Bote,0.3,l,5.00,1.667,100 ml
+2026-12-31T12:28:47.889722+00:00,svq1,18178,Lote mujer Gold Como Tú,Perfume y colonia,,1.0,ud,10.00,10.000,ud
+2026-12-31T12:28:47.889722+00:00,svq1,18186,Lote hombre 9.60 Volt,Perfume y colonia,,1.0,ud,7.50,7.500,ud
+2026-12-31T12:28:47.889722+00:00,svq1,18188,Lote infantil Granja,Perfume y colonia,Caja,1.0,ud,9.00,9.000,ud
+2026-12-31T12:28:47.889722+00:00,svq1,18189,Lote infantil Game On!,Perfume y colonia,,1.0,ud,9.50,9.500,ud
+2026-12-31T12:28:47.889722+00:00,svq1,18191,Lote infantil Digitron,Perfume y colonia,Caja,1.0,ud,8.00,8.000,ud
+2026-12-31T12:28:47.889722+00:00,svq1,21980,Compresa de incontinencia mini Deliplus sin alas,Higiene íntima,Paquete,20.0,ud,2.20,0.110,ud
+2026-12-31T12:28:47.889722+00:00,svq1,29368,Cerveza Pilsen Cruzcampo,Cerveza,Pack-12,3.0,l,4.56,1.520,L
+2026-12-31T12:28:47.889722+00:00,svq1,3026,Papaya,Fruta,Pieza,0.56,kg,2.74,4.900,kg
+2026-12-31T12:28:47.889722+00:00,svq1,3028,Manzana Golden,Fruta,Pieza,0.2,kg,0.40,2.000,kg
+2026-12-31T12:28:47.889722+00:00,svq1,3050,Mango,Fruta,Pieza,0.4,kg,1.20,3.000,kg
+2026-12-31T12:28:47.889722+00:00,svq1,3076,Piña,Fruta,Pieza,1.96,kg,3.14,1.600,kg
+2026-12-31T12:28:47.889722+00:00,svq1,3235,Naranja de mesa,Fruta,Pieza,0.34,kg,0.66,1.950,kg
+2026-12-31T12:28:47.889722+00:00,svq1,3506,Melón piel de sapo,Fruta,Pieza,3.22,kg,6.28,1.950,kg
+2026-12-31T12:28:47.889722+00:00,svq1,3515,Medio melón piel de sapo,Fruta,1/2 Pieza,1.6,kg,3.76,2.350,kg
+2026-12-31T12:28:47.889722+00:00,svq1,3914,Kaki,Fruta,Pieza,0.26,kg,0.65,2.500,kg
+2026-12-31T12:28:47.889722+00:00,svq1,4240,"Aceite de oliva 0,4º Hacendado","Aceite, vinagre y sal",Botella,1.0,l,3.30,3.300,L
+2026-12-31T12:28:47.889722+00:00,svq1,4241,"Aceite de oliva 0,4º Hacendado","Aceite, vinagre y sal",Garrafa,5.0,l,15.00,3.000,L
+2026-12-31T12:28:47.889722+00:00,svq1,4640,Aceite de oliva 1º Hacendado,"Aceite, vinagre y sal",Botella,1.0,l,3.50,3.500,L
+2026-12-31T12:28:47.889722+00:00,svq1,4641,Aceite de oliva 1º Hacendado,"Aceite, vinagre y sal",Garrafa,5.0,l,15.00,3.000,L
+2026-12-31T12:28:47.889722+00:00,svq1,52723,Cerveza Corona,Cerveza,Pack-6,1.98,l,6.90,3.485,L
+2026-12-31T12:28:47.889722+00:00,svq1,67041,Cerveza Pilsen Cruzcampo,Cerveza,Pack-6,6.0,l,7.74,1.290,L
+2026-12-31T12:28:47.889722+00:00,svq1,69066,Patata,Verdura,Pieza,0.18,kg,0.34,1.900,kg
+2026-12-31T12:28:47.889722+00:00,svq1,69173,Yuca,Verdura,Pieza,0.71,kg,2.34,3.300,kg
+2026-12-31T12:28:47.889722+00:00,svq1,69251,Col lombarda,Verdura,Pieza,0.94,kg,1.88,2.000,kg
+2026-12-31T12:28:47.889722+00:00,svq1,69310,Pimiento rojo,Verdura,Pieza,0.32,kg,0.93,2.900,kg
+2026-12-31T12:28:47.889722+00:00,svq1,69312,Pimiento verde,Verdura,Pieza,0.28,kg,0.78,2.800,kg
+2026-12-31T12:28:47.889722+00:00,svq1,69326,Berenjena,Verdura,Pieza,0.4,kg,0.88,2.200,kg
+2026-12-31T12:28:47.889722+00:00,svq1,69580,Brócoli,Verdura,Pieza,0.44,kg,1.19,2.700,kg
+2026-12-31T12:28:47.889722+00:00,svq1,69584,Pepino,Verdura,Pieza,0.25,kg,0.46,1.850,kg
+2026-12-31T12:28:47.889722+00:00,svq1,69623,Alcachofa,Verdura,Pieza,0.21,kg,0.93,4.450,kg
+2026-12-31T12:28:47.889722+00:00,svq1,8175,Manzana roja acidulce,Fruta,Pieza,0.25,kg,0.60,2.400,kg
+2026-12-31T12:28:47.889722+00:00,svq1,86351,Vasos decoración Navidad Bosque Verde reutilizables,Menaje y conservación de alimentos,Paquete,10.0,ud,1.25,0.125,ud
+2026-12-31T12:28:47.889722+00:00,svq1,86496,Bombones de chocolate con leche Lindor Lindt,Chocolate,Caja,0.2,kg,7.95,39.750,kg
