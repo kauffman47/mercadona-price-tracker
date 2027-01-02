@@ -8592,3 +8592,13 @@ captured_at,warehouse,product_id,name,category,packaging,unit_size,size_format,u
 2027-01-01T12:56:48.667082+00:00,svq1,69326,Berenjena,Verdura,Pieza,0.39,kg,0.86,2.200,kg
 2027-01-01T12:56:48.667082+00:00,svq1,69487,Rama de Tomates,Verdura,Granel,0.87,kg,2.26,2.600,kg
 2027-01-01T12:56:48.667082+00:00,svq1,8175,Manzana roja acidulce,Fruta,Pieza,0.24,kg,0.58,2.400,kg
+2027-01-02T11:36:43.588156+00:00,svq1,11548,Roscón de Reyes sin relleno Hacendado sin gluten y sin lactosa,Tartas y churros,Caja,0.36,kg,9.00,25.000,kg
+2027-01-02T11:36:43.588156+00:00,svq1,18187,Lote corporal Nivea Men,Afeitado y cuidado para hombre,,1.0,ud,11.00,11.000,ud
+2027-01-02T11:36:43.588156+00:00,svq1,18293,Delicias de queso Hacendado de papaya rellenas de mermelada y de piña rellenas con crema de mango,"Queso untable, fresco y especialidades",Bandeja,0.21,kg,3.20,15.239,kg
+2027-01-02T11:36:43.588156+00:00,svq1,3313,Uva blanca sin semillas,Fruta,Bandeja,0.6,kg,2.55,4.250,kg
+2027-01-02T11:36:43.588156+00:00,svq1,36203,Barquillos rellenos de crema turrón Hacendado,Galletas,Bote,0.2,kg,2.00,10.000,kg
+2027-01-02T11:36:43.588156+00:00,svq1,62191,Filetes de panga Hacendado ultracongelados,Pescado,Paquete,,kg,4.50,5.000,kg
+2027-01-02T11:36:43.588156+00:00,svq1,87025,Roscón de Reyes relleno con crema congelado,Tartas y churros,Caja,0.8,kg,8.80,11.000,kg
+2027-01-02T11:36:43.588156+00:00,svq1,87027,Roscón de Reyes relleno de preparado a base de nata Hacendado congelado,Tartas y churros,Caja,0.8,kg,8.80,11.000,kg
+2027-01-02T11:36:43.588156+00:00,svq1,87028,Roscón de Reyes Dúo relleno de preparado a base de nata y cacao Hacendado congelado,Tartas y churros,Caja,0.8,kg,8.80,11.000,kg
+2027-01-02T11:36:43.588156+00:00,svq1,87029,Roscón de Reyes sin relleno congelado,Tartas y churros,Caja,0.4,kg,5.80,14.500,kg
